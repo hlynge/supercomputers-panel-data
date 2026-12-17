@@ -14,8 +14,8 @@ state-owned enterprise or hardware vendor. The country-year panel adds up the
 November list by country, with variants that exclude vendor demonstration
 machines and hyperscalers.
 
-The analysis that uses this data lives in
-[hlynge/supercomputers-analysis](https://github.com/hlynge/supercomputers-analysis).
+The analysis that uses this data lives in a companion repository,
+`hlynge/supercomputers-analysis`, which is private for now.
 
 ## Files
 
