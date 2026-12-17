@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, and credit TOP500.org as the source of the underlying lists."
+type: dataset
+title: "Supercomputers Panel Data: System-Level and Country-Year Top500 Capacity, 1993-2026"
+authors:
+  - family-names: Lynge
+    given-names: Halfdan
+    orcid: "https://orcid.org/0000-0002-8548-1290"
+version: "1.0.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/hlynge/supercomputers-panel-data"
+license: CC-BY-4.0
+keywords:
+  - supercomputing
+  - high-performance computing
+  - TOP500
+  - compute infrastructure
+  - panel data

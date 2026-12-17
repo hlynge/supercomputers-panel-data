@@ -1,0 +1,2907 @@
+site_raw,country,n_entries
+Service Provider T,China,852
+Government,United States,673
+Hosting Services,United States,371
+Internet Company,China,368
+Lawrence Livermore National Laboratory,United States,357
+Semiconductor Company (C),United States,307
+Geoscience (P),United States,289
+Software Company (M),United States,287
+Los Alamos National Laboratory,United States,284
+Software Company MUS,United States,283
+Sandia National Laboratories,United States,275
+Internet Service A,China,265
+IT Service Provider,United States,260
+Government,China,229
+Software Company,United States,223
+Internet Service,China,214
+NASA/Ames Research Center/NAS,United States,196
+Commissariat a l'Energie Atomique (CEA),France,192
+Internet Service (B),China,182
+US Army Research Laboratory (ARL),United States,176
+NCSA,United States,169
+Forschungszentrum Juelich (FZJ),Germany,164
+DOE/NNSA/LLNL,United States,156
+ECMWF,United Kingdom,156
+Max-Planck-Gesellschaft MPI/IPP,Germany,132
+United Kingdom Meteorological Office,United Kingdom,131
+Banking (M),United States,127
+Financial Services (H),United States,125
+Internet Company A,China,123
+CINECA,Italy,121
+Logistic Services (E),United States,119
+IT Services Provider,United States,118
+Leibniz Rechenzentrum,Germany,118
+Saudi Aramco,Saudi Arabia,118
+IT Service Provider (D),United States,117
+Texas Advanced Computing Center/Univ. of Texas,United States,110
+CSC (Center for Scientific Computing),Finland,107
+Navy DSRC,United States,105
+UCSD/San Diego Supercomputer Center,United States,105
+Wright-Patterson Air Force Base/DoD ASC,United States,105
+ERDC MSRC,United States,104
+Oak Ridge National Laboratory,United States,104
+Software Company (M),Netherlands,103
+Hewlett-Packard,United States,101
+Telecommunication Company,China,101
+ERDC DSRC,United States,99
+Software Company (M),Ireland,98
+DJIT Company,China,97
+NVIDIA Corporation,United States,97
+DOE/SC/Argonne National Laboratory,United States,96
+BMW AG,Germany,94
+NASA/Goddard Space Flight Center,United States,93
+IT Service Provider (B),United States,92
+Japan Atomic Energy Research Institute,Japan,90
+Semiconductor Company (P),United States,89
+University of Edinburgh,United Kingdom,88
+Air Force Research Laboratory,United States,87
+National Center for High Performance Computing,Taiwan,87
+National Supercomputer Centre (NSC),Sweden,87
+Electronics,United States,85
+NCAR (National Center for Atmospheric Research),United States,82
+Swiss National Supercomputing Centre (CSCS),Switzerland,82
+Maui High-Performance Computing Center (MHPCC),United States,81
+Deutscher Wetterdienst,Germany,80
+Petróleo Brasileiro S.A,Brazil,80
+Engineering Company,China,79
+Service Provider,United States,79
+Digital Media Company (D),United States,78
+Naval Oceanographic Office (NAVOCEANO),United States,78
+SGI,United States,77
+Cray Research,United States,76
+NOAA/Geophysical Fluid Dynamics Laboratory (GFDL),United States,76
+Japan Meteorological Agency,Japan,75
+KTH - Royal Institute of Technology,Sweden,75
+"GSIC Center, Tokyo Institute of Technology",Japan,71
+Telecommunication Company,United States,71
+DKRZ - Deutsches Klimarechenzentrum,Germany,70
+Geoscience,United States,70
+Purdue University,United States,70
+Ford Motor Company,United States,68
+IBM Thomas J. Watson Research Center,United States,68
+Network Company,China,68
+Internet Service P,China,67
+Web Content Provider,United States,67
+Pittsburgh Supercomputing Center,United States,66
+SARA (Stichting Academisch Rekencentrum),Netherlands,66
+University of Tokyo,Japan,66
+Kyoto University,Japan,65
+Army Research Laboratory DoD Supercomputing Resource Center (ARL DSRC),United States,63
+Energy Company (D),United States,63
+"Information Technology Center, The University of Tokyo",Japan,63
+Lockheed Martin,United States,63
+Service Provider,China,63
+China Meteorological Administration,China,62
+CEA/TGCC-GENCI,France,61
+Cyfronet,Poland,61
+Naval Research Laboratory (NRL),United States,61
+Atos,France,60
+Financial Institution,United States,60
+Indiana University,United States,59
+Korea Meteorological Administration,"Korea, South",59
+Shared Services Canada,Canada,59
+CNRS/IDRIS-GENCI,France,58
+Cray Inc.,United States,58
+DOE/SC/LBNL/NERSC,United States,58
+Petroleum Company (G),Saudia Arabia,57
+Atomic Weapons Establishment,United Kingdom,56
+High Energy Accelerator Research Organization /KEK,Japan,56
+IT Provider (P),United States,56
+NERSC/LBNL,United States,56
+University of Tokyo/Institute for Solid State Physics,Japan,56
+WETA Digital,New Zealand,56
+Meteo France,France,55
+National Aerospace Laboratory of Japan,Japan,55
+Web Company (F),United States,55
+DOE/SC/Oak Ridge National Laboratory,United States,54
+Barcelona Supercomputing Center,Spain,53
+EDF R&D,France,53
+"Tohoku University, Institute of Fluid Science",Japan,53
+Deutsche Telekom AG,Germany,52
+Eni S.p.A.,Italy,52
+Institute for Molecular Science,Japan,52
+Silicon Graphics,United States,52
+Total Exploration Production,France,52
+HWW/Universitaet Stuttgart,Germany,51
+Manufacturing Company,United States,51
+Technische Universitaet Darmstadt,Germany,51
+"Center for Computational Sciences, University of Tsukuba",Japan,50
+Defense,United States,50
+Food Industry,United Kingdom,50
+Internet Service (S),China,50
+Pacific Northwest National Laboratory,United States,50
+University of Minnesota/Supercomputing Institute,United States,50
+Commissariat a l'Energie Atomique (CEA)/CCRT,France,49
+KISTI Supercomputing Center,"Korea, South",49
+Moscow State University - Research Computing Center,Russia,49
+IBM,United States,48
+University of Cambridge,United Kingdom,48
+Ecole Polytechnique Federale de Lausanne,Switzerland,47
+Financial Institution (P),France,47
+Telecom Company,China,47
+Microsoft Azure,United States,46
+NOAA,United States,46
+National Centers for Environmental Prediction,United States,46
+Caltech/JPL,United States,45
+DaimlerChrysler,United States,45
+Intel,United States,45
+Minnesota Supercomputer Center,United States,45
+Mississippi State University,United States,45
+Swiss Scientific Computing Center (CSCS),Switzerland,45
+AWE,United Kingdom,44
+Automotive,United States,44
+Institute of Physical and Chemical Res. (RIKEN),Japan,44
+Computacenter (UK) LTD,United Kingdom,43
+Energy Company (A),Italy,43
+GTE Communications,United States,43
+Grand Equipement National de Calcul Intensif - Centre Informatique National de l'Enseignement Suprieur (GENCI-CINES),France,43
+IT Service Provider,China,43
+Ohio Supercomputer Center,United States,43
+University of Southern California,United States,43
+CNRS/IDRIS,France,42
+Caltech,United States,42
+Georgia Institute of Technology,United States,42
+National Center for Atmospheric Research (NCAR),United States,42
+Telecom Operator (C),China,42
+Universitaet Aachen/RWTH,Germany,42
+Central Research Institute of Electric Power Industry/CRIEPI,Japan,41
+Idaho National Laboratory,United States,41
+Telecom Italia,Italy,41
+Bank (J),United Kingdom,40
+DOE/NNSA/LANL/SNL,United States,40
+Energy Company,United States,40
+IBM Development Engineering,United States,40
+Indian Institute of Tropical Meteorology,India,40
+"Information Technology Center, Nagoya University",Japan,40
+King Abdullah University of Science and Technology,Saudi Arabia,40
+Osaka University,Japan,40
+Simon Fraser University/Compute Canada,Canada,40
+"Academic Center for Computing and Media Studies (ACCMS),  Kyoto University",Japan,39
+Computacenter,United Kingdom,39
+Financial Company P,China,39
+Norwegian University of Science and Technology,Norway,39
+BASF,Germany,38
+Cambridge University,United Kingdom,38
+Centre Informatique National (CINES),France,38
+DOE/Bettis Atomic Power Laboratory,United States,38
+Retail,United States,38
+University of Alaska - ARSC,United States,38
+Web Content Provider (W),United States,38
+AT&T,United States,37
+Argonne National Laboratory,United States,37
+Commerzbank,Germany,37
+Cornell Theory Center,United States,37
+DeTeCSM,Germany,37
+Government Classified,United States,37
+Joint Supercomputer Center,Russia,37
+Karlsruher Institut für Technologie (KIT),Germany,37
+"Research Institute for Information Technology, Kyushu University",Japan,37
+Texas A&M University,United States,37
+University of Bergen,Norway,37
+Defense Contractor,United States,36
+E&P Company (A),United States,36
+Government,United Kingdom,36
+IBM - Deep Computing Capacity on Demand Center,United States,36
+National Centers for Environment Prediction,United States,36
+Semiconductor Company (D),Israel,36
+Sun,United States,36
+Universitaet Erlangen - Regionales Rechenzentrum Erlangen,Germany,36
+Clemson University,United States,35
+DOE/SC/Pacific Northwest National Laboratory,United States,35
+Shanghai Supercomputer Center,China,35
+Software Company MNED,Netherlands,35
+Vienna Scientific Cluster,Austria,35
+Western Geophysical,United States,35
+National Security Agency,United States,34
+Software Company MIR,Ireland,34
+"TU Dresden, ZIH",Germany,34
+Universitaet Paderborn - PC2,Germany,34
+Boston University,United States,33
+Financial Institution,United Kingdom,33
+IT Service Provider (C),United States,33
+Manufacturer (G),United States,33
+Nagoya University,Japan,33
+National Supercomputing Centre Singapore,Singapore,33
+Reactor & Nuclear Fuel Development,Japan,33
+Yandex,Russia,33
+DOE/National Energy Technology Laboratory,United States,32
+Harvard University,United States,32
+Hitachi Ltd. Enterprise Server Division,Japan,32
+National Institute for Environmental Studies,Japan,32
+ONERA,France,32
+Universitaet Mainz,Germany,32
+Center for Development of Advanced Computing (C-DAC),India,31
+Cloud Provider,Canada,31
+DOE/NNSA/LANL,United States,31
+EDF,France,31
+Environment Canada,Canada,31
+Gaming Company (B),China,31
+Geco-Prakla,United States,31
+Geoscience (E),United States,31
+IT Services Provider (C),United States,31
+National Institute for Fusion Science (NIFS),Japan,31
+National Institute for Materials Science,Japan,31
+Science and Technology Facilities Council - Daresbury Laboratory,United Kingdom,31
+Service Provider,Japan,31
+Tohoku University,Japan,31
+Calcul Québec/Compute Canada,Canada,30
+Classified,United States,30
+Compagnie Generale de Geophysique (CGG),United Kingdom,30
+DOE/Knolls Atomic Power Laboratory,United States,30
+Electronics,China,30
+Florida State University,United States,30
+Korea Meteorological Administration,South Korea,30
+Kyushu University,Japan,30
+Logistic Services (C),United States,30
+NASA/Langley Research Center,United States,30
+Scientific Supercomputing Center Karlsruhe,Germany,30
+Amdocs,United States,29
+HLRN at Universitaet Hannover / RRZN,Germany,29
+Meteo-France,France,29
+National Astronomical Observatory of Japan,Japan,29
+National Super Computer Center in Guangzhou,China,29
+PCSS Poznan,Poland,29
+ECMWF,Italy,28
+North Carolina Supercomputing Center (NCSC),United States,28
+Pennsylvania State University,United States,28
+Research Institute,Japan,28
+SAKURA Internet Inc. / Prunus Solutions Inc.,Japan,28
+SURF,Netherlands,28
+Semiconductor Company (Q),United States,28
+Universitaet Aachen/RWTH - IT Center,Germany,28
+American Airlines,United States,27
+Fleet Numerical Meteorology and Oceanography Center,United States,27
+Japan Adv. Inst. of Science and Technology (JAIST),Japan,27
+MIT Lincoln Laboratory Supercomputing Center,United States,27
+National Renewable Energy Laboratory,United States,27
+National Supercomputing Center in Tianjin,China,27
+Nippon Telegraph and Telephone (NTT),Japan,27
+PETROBRAS,Brazil,27
+Petroleum Company (A),United States,27
+Raytheon,United States,27
+Web Company (C),China,27
+Atmospheric Environment Service (AES),Canada,26
+Boeing,United States,26
+EPSRC/University of Edinburgh,United Kingdom,26
+Energy Company (G),United States,26
+Financial Services (N),United States,26
+Government,France,26
+"Pawsey Supercomputing Centre, Kensington, Western Australia",Australia,26
+SberCloud,Russia,26
+SciNet/University of Toronto/Compute Canada,Canada,26
+Semiconductor Company (O),United Kingdom,26
+State Grid Corp,China,26
+CSAR at the University of Manchester,United Kingdom,25
+Chemical Company,Germany,25
+HLRS - Höchstleistungsrechenzentrum Stuttgart,Germany,25
+IBM - Rochester,United States,25
+IBM Poughkeepsie Benchmarking Center,United States,25
+"IT4Innovations National Supercomputing Center, VSB-Technical University of Ostrava",Czechia,25
+Japan Aerospace eXploration Agency,Japan,25
+NOAA/Oak Ridge National Laboratory,United States,25
+Oracle Corporation,United States,25
+Samsung Electronics,South Korea,25
+Universitaet Frankfurt,Germany,25
+VW (Volkswagen AG),Germany,25
+BellSouth,United States,24
+Bull,France,24
+Cloud Company,China,24
+GDIT/NOAA/WCOSS,United States,24
+Geoscience (C),United Kingdom,24
+HLRN at ZIB/Konrad Zuse-Zentrum Berlin,Germany,24
+IZUM,Slovenia,24
+Laboratório Nacional de Computação Científica,Brazil,24
+Louisiana State University,United States,24
+NOAA Environmental Security Computer Center,United States,24
+Service Provider,"Korea, South",24
+Software Company (M),Singapore,24
+"Computer Network Information Center, Chinese Academy of Science",China,23
+Financial DCCoD (B),United Kingdom,23
+NRI for Earth Science and Disaster (NIED),Japan,23
+National Supercomputing Centre in Shenzhen (NSCS),China,23
+State Farm,United States,23
+Universitaet Stuttgart,Germany,23
+Cerner Corp.,United States,22
+Defense Research Agency (DRA),United Kingdom,22
+Energy Company,China,22
+Financial Institution (M),United States,22
+Group 42,United Arab Emirates,22
+Japan Atomic Energy Agency (JAEA),Japan,22
+Manufacturing Industry (O),China,22
+NEC Fuchu Plant,Japan,22
+National Institute for Fusion Science,Japan,22
+National Supercomputing Center in Wuxi,China,22
+Petroleum Geo-Services,United States,22
+Service Provider K,China,22
+Telecommunication Company,Japan,22
+US Army HPC Research Center at NCS,United States,22
+US Army Space and Missile Defense Command,United States,22
+ZIB/Konrad Zuse-Zentrum fuer Informationstechnik,Germany,22
+CERN,Switzerland,21
+EuroHPC/CSC,Finland,21
+Geotrace,United States,21
+Government,Germany,21
+HLRN at ZIB/Konrad Zuse-Zentrum fuer Informationstechnik,Germany,21
+Hokkaido University,Japan,21
+IT Service Provider,United Kingdom,21
+NERSC/LLNL,United States,21
+National Institute of Advanced Industrial Science and Technology (AIST),Japan,21
+Seoul National University,"Korea, South",21
+SharcNet,Canada,21
+US Navy,United States,21
+University of Kentucky,United States,21
+Facebook,United States,20
+Financial Institution (P),United Kingdom,20
+Meteorological Research Institute/JMA,Japan,20
+Motorola,United States,20
+NNSA/Sandia National Laboratories,United States,20
+National Centre for Medium Range Weather Forecasting,India,20
+PGS,United States,20
+Petroleum Company,United Kingdom,20
+Real World Computing (RWCP),Japan,20
+Samsung SDS,"Korea, South",20
+Semiconductor Company (F),India,20
+Sprint PCS,United States,20
+The Angstrom Technology Partnership,Japan,20
+University of Southampton,United Kingdom,20
+Amazon Web Services,United States,19
+"Center for Computational Science, University of Tsukuba",Japan,19
+Classified,United Kingdom,19
+DaimlerChrysler,Germany,19
+"Grid Technology Research Center, AIST",Japan,19
+IDRIS,France,19
+IT Service Provider (L),China,19
+"Information Initiative Center, Hokkaido University",Japan,19
+Institute for Materials Research/Tohoku University,Japan,19
+LuxProvide,Luxembourg,19
+LvLiang Cloud Computing Center,China,19
+MIT,United States,19
+National Institute for Computational Sciences/University of Tennessee,United States,19
+New York University,United States,19
+Software Company MUK,United Kingdom,19
+"University at Buffalo, SUNY, Center for Computational Res.",United States,19
+University of Bristol,United Kingdom,19
+"University of California, Los Angeles",United States,19
+University of Florida,United States,19
+Western Geophysical,United Kingdom,19
+Australian National University,Australia,18
+Automative Company,United States,18
+China Mobile,China,18
+Dell Technologies HPC & AI Innovation Lab,United States,18
+Financial Institution (D),Germany,18
+Financial Services (O),United Kingdom,18
+France Telecom,France,18
+"Gdansk University of Technology, CI Task",Poland,18
+German Aerospace Center,Germany,18
+IT Services Provider (B),China,18
+Intel SSD Development Centers,United States,18
+Louisiana Optical Network Initiative,United States,18
+NIH (National Institutes of Health),United States,18
+Princeton University,United States,18
+Recursion,United States,18
+Sprint,United States,18
+ThyssenKrupp Information Systems,Germany,18
+UNINETT Sigma2 AS,Norway,18
+Universitaet Wuppertal,Germany,18
+Verizon,United States,18
+debis Systemhaus,Germany,18
+"Advanced Center for Computing and Communication, RIKEN",Japan,17
+Arnold Engineering Development Center (AEDC),United States,17
+Bank,United States,17
+Brigham Young University,United States,17
+Bureau of Meteorology / CSIRO HPCCC,Australia,17
+Compagnie Generale de Geophysique (CGG),France,17
+EDS,United Kingdom,17
+EuroHPC/CINECA,Italy,17
+Fermi National Accelerator Laboratory,United States,17
+Financial Institution,Sweden,17
+IT Services Provider (C),Sweden,17
+IT Services Provider (D),United States,17
+Internet Company B,China,17
+Japan Marine Science and Technology,Japan,17
+Logistic Services (D),Germany,17
+Los Alamos National Laboratory/ACL,United States,17
+"Network Computing Services, Inc.",United States,17
+Phillips Petroleum Company,United States,17
+RIKEN Advanced Institute for Computational Science (AICS),Japan,17
+RIKEN Center for Computational Science,Japan,17
+Rice University,United States,17
+Sugon,China,17
+Sun Trust Florida,United States,17
+Technische Universitaet Dresden,Germany,17
+Tsukuba Advanced Computing Center - TACC/AIST,Japan,17
+University of Sherbrooke,Canada,17
+Virginia Tech,United States,17
+Volvo,Sweden,17
+Airbus,France,16
+American Express,United States,16
+Audi AG,Germany,16
+Centrica Plc,United Kingdom,16
+Cloud Provider,Australia,16
+Descartes Labs,United States,16
+Deutsche Bank,Germany,16
+Digital Media Company (B),United States,16
+Exploration & Production - Eni S.p.A.,Italy,16
+GMD,Germany,16
+Grant Tensor,United States,16
+Hewlett Packard Enterprise,France,16
+"Interdisciplinary Centre for Mathematical and Computational Modelling, University of Warsaw",Poland,16
+Japan Atomic Energy Agency(JAEA)/ National Institutes for Quantum and Radiological Science and Technology(QST),Japan,16
+Joint Center for Advanced High Performance Computing,Japan,16
+Leonardo SpA,Italy,16
+National Aerospace Laboratory (NLR),Netherlands,16
+National Computational Infrastructure (NCI Australia),Australia,16
+POSDATA,"Korea, South",16
+Rensselaer Polytechnic Institute Center for Computational Innovations (CCI),United States,16
+Sandia National Laboratories / National Renewable Energy Laboratory,United States,16
+Software Company (M),United Kingdom,16
+Toyota Central Research & Development,Japan,16
+Tsinghua University,China,16
+University of Utah,United States,16
+Wroclaw Centre for Networking and Supercomputing,Poland,16
+Arrow Enterprise Computing Solutions,United States,15
+CILEA,Italy,15
+Charles Schwab,United States,15
+Communications,Israel,15
+"Computational Research Laboratories, TATA SONS",India,15
+Data Processing,United States,15
+ETH,Switzerland,15
+Electricity Company,China,15
+Federal Express,United States,15
+Geoscience (D),Mexico,15
+Government Communications Headquarters,United Kingdom,15
+HPCx,United Kingdom,15
+I2 Technologies Inc.,United States,15
+"Institute of Process Engineering, Chinese Academy of Sciences",China,15
+"International Fusion Energy Research Centre (IFERC), EU(F4E) - Japan Broader Approach collaboration",Japan,15
+Internet Service U,China,15
+Mobil / Technical Center,United States,15
+National Institute of Genetics,Japan,15
+PIK,Germany,15
+"Rokkasho Fusion Institute, National Institutes for Quantum and Radiological Science and Technology",Japan,15
+SBM Gates Arrow Com.,United States,15
+Science and Technology Facilities Council,United Kingdom,15
+Semiconductor Company (J),United States,15
+Software Company MNY,Norway,15
+South Ural State University,Russia,15
+"Stony Brook/BNL, New York Center for Computational Sciences",United States,15
+Telkom SA,South Africa,15
+The Earth Simulator Center,Japan,15
+Toyota Motor Company,Japan,15
+UNI-C,Denmark,15
+University of Michigan,United States,15
+"University of Tokyo/Human Genome Center, IMS",Japan,15
+ASTRON/University Groningen,Netherlands,14
+Actebis Peacock GmbH,Germany,14
+Air Force Weather Agency,United States,14
+Australian Partnership for Advanced Computing (APAC),Australia,14
+Bell Canada,Canada,14
+COLSA,United States,14
+Cenaero,Belgium,14
+Central Weather Administration,Taiwan,14
+Digital China Ltd.,China,14
+Digital Media,United States,14
+E-Commerce,United States,14
+EDS,United States,14
+EuroHPC/BSC,Spain,14
+Forecast Systems Laboratory - NOAA,United States,14
+Geoscience (H),India,14
+Institute of Statistical Mathematics,Japan,14
+Korea Institute of Science and Technology Information,South Korea,14
+Microsoft Research,United States,14
+Mitsubishi Electric Corporation,Japan,14
+NHR@Göttingen,Germany,14
+National Institutes of Health (NIH),United States,14
+National Research Institute for Metals,Japan,14
+National Super Computer Center in Hunan,China,14
+National Supercomputing Center in Jinan,China,14
+Rensselaer Polytechnic Institute,United States,14
+SURFsara,Netherlands,14
+Semiconductor Company (I),United States,14
+Semiconductor Company (M),United States,14
+Shanghai Jiao Tong University,China,14
+University of Chicago,United States,14
+University of Manchester,United Kingdom,14
+University of North Carolina,United States,14
+University of Oklahoma,United States,14
+University of Texas,United States,14
+Volkswagen AG at Green Mountain A/S,Norway,14
+Xinjiang SC Center,China,14
+ATR,Japan,13
+Bank,United Kingdom,13
+Central South University,China,13
+Chalmers University of Technology,Sweden,13
+Clearstream Services,Luxembourg,13
+Columbia University,United States,13
+Communications Res. Lab. (CRL),Japan,13
+Danish Meteorological Institute,Denmark,13
+Ensign Geophysics,United Kingdom,13
+ExxonMobil,United States,13
+Financial Services P,China,13
+HLRN+ at GWDG/University of Göttingen,Germany,13
+IBM Rochester,United States,13
+INRIA - Sophia Antipolis,France,13
+Informix,United States,13
+Japan Agency for Marine-Earth Science and Technology,Japan,13
+Manufacturing Company,Japan,13
+Media & Entertainment (C),United States,13
+"Meteorological Research Institute, Japan Meteorological Agency",Japan,13
+Mohammed VI Polytechnic University - African Supercomputing Centre,Morocco,13
+Nanjing University,China,13
+National Lab. for High Energy Physics,Japan,13
+Naval Oceanographic Office - NAVO MSRC,United States,13
+ROMEO HPC Center - Champagne-Ardenne,France,13
+SoftBank Corp.,Japan,13
+Software Company MBZ,Brazil,13
+Software Company MJP,Japan,13
+Southern University of Science and Technology,China,13
+TRW,United States,13
+Telecommunication Company,Italy,13
+"The Institute for Solid State Physics, The University of Tokyo",Japan,13
+University of Adelaide,Australia,13
+University of Houston,United States,13
+University of Tsukuba,Japan,13
+British Airways,United Kingdom,12
+C4 / Centre Europeo del Parallelismo de Barcelona,Spain,12
+Centre for High Performance Computing,South Africa,12
+Chase Manhattan,United States,12
+ConocoPhillips,United States,12
+Consortium Petascale Supercomputer Bulgaria,Bulgaria,12
+Dassault Aviation,France,12
+Defense Classified,United States,12
+Environmental Protection Agency,United States,12
+Finance Company,United States,12
+Financial Services Company (G),United States,12
+Flatiron Institute,United States,12
+General Motors,United States,12
+Geoscience (B),India,12
+German Aerospace Laboratory (DLR),Germany,12
+Gesellschaft fuer wissenschaftliche Datenverarbeitung,Germany,12
+Government,Russia,12
+HPC2N - Umea University,Sweden,12
+Hessian.AI,Germany,12
+Hewlett Packard Enterprise,United States,12
+Hewlett-Packard CXTC,United States,12
+Insight Direct,United States,12
+Institute of Space & Astronautical Science (ISAS),Japan,12
+Kaiser,United States,12
+Kakao Enterprise,South Korea,12
+Kurchatov Institute Moscow,Russia,12
+Lockheed Missiles and Space Company,United States,12
+Martin Marietta,United States,12
+Max-Planck-Gesellschaft MPI/Albert-Einstein-Institut,Germany,12
+Meteorological Service of Canada (MSC),Canada,12
+NEC,Japan,12
+National Cancer Institute,United States,12
+National Computational Infrastructure National Facility (NCI-NF),Australia,12
+SiDi,Brazil,12
+Suzuki Motor,Japan,12
+The Scripps Research Institute,United States,12
+Umea University / HPC2N,Sweden,12
+Universitaet Hannover / RRZN,Germany,12
+Universitaet Karlsruhe,Germany,12
+University of Queensland,Australia,12
+University of Toronto,Canada,12
+Victorian Life Sciences Computation Initiative,Australia,12
+AMOCO,United States,11
+AWI (Alfred Wegener Institut),Germany,11
+Animal Logic,Australia,11
+Baker Hughes,United States,11
+Bank (H),Germany,11
+Bank (I),United Kingdom,11
+Bank of America,United States,11
+Bayer AG,Germany,11
+Bear Stearns,United States,11
+Cisco,United States,11
+Communications,France,11
+DLR,Germany,11
+Delta Airlines,United States,11
+Digital Media Company (E),United States,11
+Electrionic Industry,United States,11
+Financial Institution (),France,11
+Financial Institution (U1),United States,11
+Hitachi Mechanical Engineering Res. Lab.,Japan,11
+Information Agency,France,11
+Internet Company S,China,11
+KT Freetel,"Korea, South",11
+MCI Worldcom,United States,11
+MITI - AIST - RIPS,Japan,11
+Magirus International,Germany,11
+Merlion Trade GmbH,Austria,11
+NASA/Ames Research Center/NAS/DAO,United States,11
+Nebius,Netherlands,11
+PSA Peugeot Citroen,France,11
+"Rensselaer Polytechnic Institute, Computational Center for Nanotechnology Innovations",United States,11
+SciNet/University of Toronto,Canada,11
+Software Company MGER,Germany,11
+Software Company MSG,Singapore,11
+Stanford University,United States,11
+TRUBA,Turkey,11
+Taiwan Central Weather Bureau & CAA,Taiwan,11
+Telecom Denmark (Danadata),Denmark,11
+University of California at Berkeley,United States,11
+University of Rochester,United States,11
+Air Force Research Laboratory/Information Director,United States,10
+Aleph Alpha,Germany,10
+Arizona State University,United States,10
+Automotive Manufacturer,France,10
+Belgacom,Belgium,10
+Bristol-Myers Squibb,United States,10
+CLUMEQ - McGill University,Canada,10
+China Telecom,China,10
+Commonwealth Scientific and Industrial Research Organisation (CSIRO),Australia,10
+Credit Suisse,Switzerland,10
+DKFZ,Germany,10
+Distribution,United States,10
+E-Systems/Raytheon,United States,10
+ENEA,Italy,10
+Electricite de France,France,10
+Financial Service Provider,United States,10
+Flatiron Institute - Simons Foundation,United States,10
+Food Industry,France,10
+Fujitsu,United States,10
+GX Technology,United States,10
+Governmental Information-Technology Development Agency (KIFÜ),Hungary,10
+Honeywell,United States,10
+IBM Research,Switzerland,10
+IFP (Institute Francais du Petrole),France,10
+INPE (National Institute for Space Research),Brazil,10
+IT Service Provider,Germany,10
+IT Service Provider (C),Canada,10
+IT Service Provider (C),Netherlands,10
+"IT4Innovations National Supercomputing Center, VSB-Technical University of Ostrava",Czech Republic,10
+Institut de Physique du Globe de Paris (IPG),France,10
+Insurance Company,United States,10
+Irish Centre for High-End Computing,Ireland,10
+JAXA,Japan,10
+Japan Agency for Marine -Earth Science and Technology,Japan,10
+King Abdulaziz City for Science and Technology,Saudi Arabia,10
+"LASG/Institute of Atmospheric Physics, CAS",China,10
+Manufacturing Company,France,10
+Manufacturing Company B,Germany,10
+Media & Entertainment (A),United States,10
+NASA/Lewis Research Center,United States,10
+NASA/Marshall Space Flight Center,United States,10
+NYU Langone Health,United States,10
+New Mexico Computing Applications Center (NMCAC),United States,10
+Petroleum Company,China,10
+Prudential Insurance,United States,10
+Retailer (C),United States,10
+Silicon Graphics,Switzerland,10
+Technical University Delft (TUD),Netherlands,10
+Technische Universitaet Chemnitz,Germany,10
+Technische Universitaet Wien,Austria,10
+Telecommunications Company,China,10
+The Sabre Group,United States,10
+Trading Company,China,10
+Universitaet Erlangen,Germany,10
+Universitaet Heidelberg - IWR,Germany,10
+University of Oslo,Norway,10
+Vestas Wind Systems A/S,Denmark,10
+Wachovia Corporation,United States,10
+Web-Service Provider,United States,10
+Aetna Life Insurance,United States,9
+Air Force/Eglin Air Force Base,United States,9
+Ameritrade Inc.,United States,9
+Autozone,United States,9
+CINECA / SCS - SuperComputing Solution,Italy,9
+Calcul Canada/Calcul Québec/Université de Sherbrooke,Canada,9
+Chevron,United States,9
+"Computational Biology Research Center, AIST",Japan,9
+Core42,United Arab Emirates,9
+Defense,Sweden,9
+EDS/ Adam Opel AG,Germany,9
+Energy Company (G),Malaysia,9
+Energy Company B,China,9
+Financial Institution,Japan,9
+Financial Institution (),United States,9
+GIST SCENT,South Korea,9
+Gaming,France,9
+Gaming Company,United States,9
+Geoscience P,United States,9
+Hosting Company,United States,9
+Hosting Company (M),Austria,9
+IT Services Provider,China,9
+IT Services Provider (B),India,9
+Information Technology Company (P),China,9
+"Institute of Atmospheric Physics, Chinese Academy of Sciences",China,9
+JPL,United States,9
+Lockheed Advanced Development,United States,9
+Logistics,Germany,9
+MCloud Company,China,9
+MIT/Lincoln Laboratory,United States,9
+Manufacturing Company C,Germany,9
+NASA Center for Climate Simulation,United States,9
+NASA/Ames Research Center/CCF,United States,9
+NEC Scientific Information Systems Dev. (NSIS),Japan,9
+NSTDA Supercomputer Center (ThaiSC),Thailand,9
+"National Computational Infrastructure, Australian National University",Australia,9
+Netsiel S.P.A.,Italy,9
+Network Company,United States,9
+Omnitel Pronto Italia,Italy,9
+On Demand Center,United States,9
+Oregon State University,United States,9
+OverWrite,United Kingdom,9
+Philip Morris,United States,9
+Preferred Networks,Japan,9
+Semiconductor Company (H),United States,9
+Service Provider B,China,9
+Sinopec,China,9
+Software Company MCA,Canada,9
+St. Petersburg Polytechnic University,Russia,9
+Taiwan National Center for High-performance Computing,Taiwan,9
+The Institute of Statistical Mathematics,Japan,9
+Universidad Nacional Autonoma de Mexico,Mexico,9
+University of Colorado,United States,9
+University of Maryland,United States,9
+University of Reading,United Kingdom,9
+University of Washington,United States,9
+University of Wisconsin,United States,9
+W.W. Grainger,United States,9
+Westinghouse Electric,United States,9
+Zungwon,"Korea, South",9
+AI company J,China,8
+Academic Computer Centre in Gdansk,Poland,8
+Adam Opel AG,Germany,8
+Automotive Manufacturer,Japan,8
+Bank (Z),China,8
+Bank G,China,8
+CSIRO,Australia,8
+Calyon,France,8
+Chengdu SC Center,China,8
+China Manufacture Company B,China,8
+Chinese Academy of Science,China,8
+Chip Manufacturer (B),United States,8
+Cincinnati Bell Information Systems (CBIS),United States,8
+Citicorp,United States,8
+Defence,Australia,8
+Digital Equipment Corporation,United States,8
+ETH Zuerich,Switzerland,8
+EuroHPC/FZJ,Germany,8
+Financial Institution,France,8
+Financial Institution (H),Australia,8
+Financial Services (M),United Kingdom,8
+Gaming Company (B),Taiwan,8
+Geely Auto Group,China,8
+HHSAICC1,Taiwan,8
+Hong Kong University of Science and Technology,Hong Kong,8
+IIT Company,China,8
+IT Services Provider,Russia,8
+Information Services,United States,8
+"Information Systems Division, RIKEN",Japan,8
+"Institute for Materials Research, Tohoku University (IMR)",Japan,8
+Instituto Nacional de Meteorologia,Spain,8
+Knolls Atomic Power Laboratory,United States,8
+Korea Telecom,South Korea,8
+"Kyoto University, Institute for Chemical Research",Japan,8
+Lexis Nexis,United States,8
+Lockheed Aeronautical Systems Company,United States,8
+Logistic Services,China,8
+Logistic Services,Germany,8
+Mannesmann Mobilfunk,Germany,8
+Micron Technology,United States,8
+Ministry of the Interior,"Korea, South",8
+Missle & Space Intelligence Center,United States,8
+NEC Systems Laboratories Inc.,United States,8
+NOAA/ESRL/GSD,United States,8
+National Center for Medium Range Weather Forecast,India,8
+Nissan Motor,Japan,8
+Philips Lighting,Netherlands,8
+Qwest,United States,8
+Renault,France,8
+Research Laboratory H,China,8
+SENAI CIMATEC,Brazil,8
+SK Telecom,South Korea,8
+SOSCIP/LKSAVI/University of Toronto,Canada,8
+Semiconductor Company (N),United States,8
+Shell,Netherlands,8
+Shell Oil Corporation,United States,8
+Sigma2,Norway,8
+Software Company (M),Norway,8
+Southwestern Bell,United States,8
+Space and Naval Warfare Systems Center (NRAD),United States,8
+Statoil,Norway,8
+"Supercomputer Education and Research Centre (SERC), Indian Institute of Science",India,8
+US Air Force,United States,8
+Universitaet Wien,Austria,8
+University of Alaska - Arctic Region Supercomputing Center,United States,8
+University of Arizona,United States,8
+University of Hong Kong,Hong Kong,8
+University of Illinois,United States,8
+University of Minnesota,United States,8
+Veritas DGC,United States,8
+Vertex Pharmaceuticals,United States,8
+Vodafone (KK) Chuo,Japan,8
+Walt Disney Feature Animation,United States,8
+Web Services,United States,8
+WorldCom,United States,8
+#CloudMTS,Russia,7
+AMK,Germany,7
+Academy of Mathematics and System Science,China,7
+Aerospace Company,United States,7
+Aerospace Company (E),Germany,7
+Alcatel,France,7
+Allstate Insurance,United States,7
+Amazon,United States,7
+Automotive Manufacturer (F),Italy,7
+BP,United States,7
+Bank (J),China,7
+Bank I,China,7
+Banque National Paris,France,7
+Brasil Telecom,Brazil,7
+CNPC Sichuan Geophysical Company,China,7
+CRS4,Italy,7
+CUBOX,South Korea,7
+Centre de Supercomputacio de Catalunya,Spain,7
+Centro de SupercomputaciÃ³n de Galicia,Spain,7
+China Unicom,China,7
+Compagnie Generale de Geophysique (CGG),Malaysia,7
+Compagnie Generale de Geophysique (CGG),United States,7
+"Cyberscience Center, Tohoku University",Japan,7
+Datacenter,Germany,7
+DeepL SE Super POD Cluster Mercury,Sweden,7
+Doshisha University,Japan,7
+E-commerce,United States,7
+Electrionic Industry,Sweden,7
+Electronics Company,Japan,7
+Energy Company (DD),United States,7
+Enron Capital,United States,7
+Financial Institution,Hong Kong,7
+Financial Institution (J),United Kingdom,7
+Financial Institution (Q),France,7
+Fuji Heavy,Japan,7
+Government,Canada,7
+Government,South Korea,7
+Government Agency,Sweden,7
+Government Agency (S),China,7
+Grant Tensor,United Kingdom,7
+HTC,Germany,7
+Hitachi,Japan,7
+IBM - Almaden Research Center,United States,7
+IT Service Provider,Denmark,7
+IT Services Provider,Japan,7
+IT Services Provider (B),Canada,7
+Johns Hopkins University,United States,7
+Josef Stefan Institut,Slovenia,7
+Korea Institute of Science and Technology,"Korea, South",7
+Logistic Services,United States,7
+Lunds Tekniska Hogskola,Sweden,7
+MUSICA,Austria,7
+Manufacturing Company (V),China,7
+Mazda Motor Corporation,Japan,7
+Merck & Co,United States,7
+Mitsubishi Motors Company,Japan,7
+MobilCom,Germany,7
+NASA/ Jet Propulsion Laboratory,United States,7
+NAVER Corp,South Korea,7
+NIST - US Department of Commerce,United States,7
+NOAA/National Centers for Environment Prediction,United States,7
+NTT Communications Tokyo No.4 Data Center,Japan,7
+National Cancer Research Institute,Japan,7
+National Cardiovascular Center,Japan,7
+National Institute for Space Research (INPE),Brazil,7
+Navy POPS Supercomputing Facility,United States,7
+Nike,United States,7
+Owens Corning,United States,7
+Pharmaceutical Company,Germany,7
+Real World Computing (RWCP)/Tsukuba Research Center,Japan,7
+"Rokkasho Institute for Fusion Energy, National Institutes for Quantum Science and Technology",Japan,7
+Rutherford Appleton Laboratory,United Kingdom,7
+SBC Service Inc,United States,7
+SRC,United States,7
+"SciNet, University of Toronto, Digital Research Alliance of Canada",Canada,7
+Semiconductor Company (E),United States,7
+Service Provider NE,China,7
+Services Company (S),United States,7
+Servicio Meteorológico Nacional,Argentina,7
+Shell KSEPL,Netherlands,7
+Sobeys Canada,Canada,7
+Software,United States,7
+Software Company,Finland,7
+Software Company,"Korea, South",7
+Sony Pictures Imageworks,United States,7
+Sony. Information Technologies Laboratories.,Japan,7
+Stanford Research Computing Center,United States,7
+Suzhou SC center,China,7
+T-Systems,Germany,7
+Taisei Construction,Japan,7
+Telcel Radiomovil Dipsa,Mexico,7
+Telecommunication Company,Poland,7
+Texas Tech University,United States,7
+The University of Melbourne,Australia,7
+Tokyo University,Japan,7
+Toshiba,Japan,7
+Toshiba Corp - Power Systems & Service Company,Japan,7
+Total SA,France,7
+Transco PLC,United Kingdom,7
+UBS Warburg,United Kingdom,7
+US Air Force/National Test Facility,United States,7
+Universitaet Hamburg-Harburg,Germany,7
+Universitaet Tuebingen,Germany,7
+University of Nebraska,United States,7
+University of Tromso,Norway,7
+"Vikram Sarabhai Space Centre, Indian Space Research Organisation",India,7
+Vodafone,United Kingdom,7
+Volvo Personvagnar AB,Sweden,7
+WesternGeco,United States,7
+Westgrid,Canada,7
+AMD Developer Center,United States,6
+AT&T Wireless,United States,6
+Acxiom,United States,6
+Aerotek,United States,6
+Agilent,United States,6
+Ahold,United States,6
+Ahrefs US DC,United States,6
+Airbus,Germany,6
+Alliant Techsystems Inc.,United States,6
+Altria Group - Philip Morris Management,United States,6
+America On Line (AOL),United States,6
+Arizona State University/TGEN,United States,6
+Automotive Manufacturer (A),Japan,6
+Azure West Europe,Netherlands,6
+Bank (K),Belgium,6
+Beijing Meteorological Association,China,6
+CBRC - Tsukuba Advanced Computing Center - TACC/AIST,Japan,6
+CSIR Fourth Paradigm Institute (CSIR-4PI),India,6
+CSIRO (Commonwealth Scientific),Australia,6
+"Center for Advanced Intelligence Project, RIKEN",Japan,6
+China National Petroleum Corporation,China,6
+Chip Manufacturer (A),United States,6
+Computer Sciences Corporation (CSC),United Kingdom,6
+Consulting (C),United States,6
+DLR - CASE,Germany,6
+DOE/NNSA/Naval Nuclear Laboratory,United States,6
+Datacenter,United States,6
+Deutsche Morgan Grenfell,United Kingdom,6
+Du Pont De Nemours & Company,United States,6
+Energy Company (C),United States,6
+Epsilon,United States,6
+Excel Communications,United States,6
+FCT,Portugal,6
+Fidelity Investments,United States,6
+Financial DCCoD (A),United Kingdom,6
+Financial Institution (),Belgium,6
+Financial Institution (B),China,6
+Financial Institution (S1),Spain,6
+Financial Institution (U2),United States,6
+Financial Services (M),United States,6
+Fujitsu Numazu Plant,Japan,6
+Fujitsu System Evaluation Center,Japan,6
+Gaming Company,Ireland,6
+Gateway,United States,6
+General Motors/Hughes Missile Systems Company,United States,6
+Geoscience (C),Egypt,6
+Grand Equipement National de Calcul Intensif - Centre Informatique National de l'Enseignement Supérieur (GENCI-CINES),France,6
+Harvard University - FAS Research Computing,United States,6
+Honda Research and Development Company,Japan,6
+IBM Advanced Client Technology Center,United States,6
+"IBM Rochester, On Demand Deep Computing Center",United States,6
+IN2P3,France,6
+Indian Institute of Technology - Kanpur,India,6
+"Indian Lattice Gauge Theory Initiative (ILGTI), Tata Institute of Fundamental Research (TIFR)",India,6
+Industrial Light & Magic,United States,6
+Information Service,France,6
+Institute of High Performance Computing (IHPC),Singapore,6
+Institute of Information and Communication Technologies at the Bulgarian Academy of Sciences,Bulgaria,6
+Institute of Scientific Computing/Nankai University,China,6
+Internet Service J,China,6
+Japan Science and Technology,Japan,6
+Kawasaki Heavy Industry,Japan,6
+Lockheed,United States,6
+MTU Aero Engines,Germany,6
+Manufacturing Industry (A),Norway,6
+McDonnell Douglas,United States,6
+Meiji University,Japan,6
+Microsoft Azure,Netherlands,6
+Morse Computer,United Kingdom,6
+NACAD/COPPE/UFRJ,Brazil,6
+NOAA R&D/ National Centers for Environmental Prediction,United States,6
+NVIDIA Corporation,Taiwan,6
+National Institute for Water and Atmospheric Resea,New Zealand,6
+Naval Oceanographic Office - NAVO DSRC,United States,6
+Network Equipment Provider,United States,6
+New York City - Human Resources,United States,6
+Nuclear Power Engineering,Japan,6
+Obayashi Corporation,Japan,6
+Okazaki Bunshi Ken,Japan,6
+Opera KEF-1,Iceland,6
+Petroleum Company (C),Brazil,6
+Pratt and Whitney,United States,6
+Prudential Securities,United States,6
+Pukou Advanced Computing Center,China,6
+R-Systems,United States,6
+Research Center,China,6
+Retailer (D),Taiwan,6
+Rutgers University,United States,6
+SDS AI,Israel,6
+SG SGBI,France,6
+SberBank,Russia,6
+Sears Product Service Group,United States,6
+Sharp,Japan,6
+Shell KSLA,Netherlands,6
+Siemens,Germany,6
+Skoda Auto a.s.,Czechia,6
+Software Company (M),Hong Kong,6
+Software Company (M),Japan,6
+Software Company MSW,Switzerland,6
+Sony Data,United Kingdom,6
+Stanford University/Biomedical Computational Facility,United States,6
+State of Ohio,United States,6
+TELUS Communications Inc.,Canada,6
+TOTAL,United States,6
+Talk America,United States,6
+Technology Innovation Institute (TII),United Arab Emirates,6
+Telecom Italia Mobile,Italy,6
+Thinking Machines,United States,6
+Tokyo Metropolitan University,Japan,6
+Tokyo Mitsubishi Bank,United Kingdom,6
+Turboinstitute,Slovenia,6
+UNI-C/Aarhus,Denmark,6
+US Naval Air Warfare Center (NAWC),United States,6
+US Navy classified,United States,6
+UT SimCenter at Chattanooga,United States,6
+United Airlines,United States,6
+Universitaet Leipzig,Germany,6
+Universitaet Mannheim,Germany,6
+Universitaet Regensburg,Germany,6
+Universitaet Rostock,Germany,6
+University College London (UCL),United Kingdom,6
+University Heidelberg and University Mannheim,Germany,6
+University of Athens,Greece,6
+"University of Cologne, Regional Computing Centre",Germany,6
+University of Melbourne,Australia,6
+University of Pennsylvania,United States,6
+University of Rochester - Laboratory for Laser Energetics,United States,6
+Verizon SCell,United States,6
+Victorian Partnership for Advanced Computing (VPAC),Australia,6
+Voicestream Wireless,United States,6
+Web-Service Provider,Hong Kong,6
+Wells Fargo,United States,6
+Youngwoo,"Korea, South",6
+Yukawa Institute for Theoretical Physics (YITP),Japan,6
+eBay,United States,6
+ABN AMRO,Netherlands,5
+AMD QTS Data Center,United States,5
+ATR Optical Communication Lab,Japan,5
+Adapco,United States,5
+Agricultural Bank of China (ABC) Shandong,China,5
+Air Force Research Laboratory - ARFL DSRC,United States,5
+Applera/Celera Genomics,United States,5
+Arabian American Oil Company,Saudia Arabia,5
+Automotive Company,Japan,5
+Azure East US,United States,5
+Azure South Central US,United States,5
+Azure West US 2,United States,5
+BCDI,United States,5
+Bank,Germany,5
+Bank,Italy,5
+Bank Administration Institute (BAI),United States,5
+Banking,France,5
+Banking,Russia,5
+Baotou Advanced Computing Center,China,5
+CENAPAD-MG/CO,Brazil,5
+CERFACS,France,5
+CIE Gegetel SI,France,5
+"CII, Institute of Science Tokyo",Japan,5
+Canon,Japan,5
+"Carrillo Business Technologies, Inc",United States,5
+CeSViMa - BSC,Spain,5
+Center for Biological Sequence Analysis - DTU,Denmark,5
+Centre for Development of Advanced Computing (C-DAC),India,5
+Centro Euro-Mediterraneo per i Cambiamenti Climatici,Italy,5
+Chase GlobalNet,United States,5
+Chinese Bank A,China,5
+Communications,United States,5
+Core International,China,5
+Credit Suisse/First Boston,United Kingdom,5
+Daiei Information,Japan,5
+Danish Centre for AI Innovation,Denmark,5
+Daresbury Laboratory,United Kingdom,5
+DeepL Datacenter Sweden,Sweden,5
+Dell EMC HPC Innovation lab,United States,5
+Digital Media Company (C),United Kingdom,5
+EDINFOR,Portugal,5
+EMBL,Germany,5
+Eli Lilly and Company,United States,5
+Engineering Company,Germany,5
+European Space Agency (ESTEC),Netherlands,5
+Fastweb S.p.A.,Italy,5
+Financial Company (C A1),China,5
+Financial Institution (K),United States,5
+Financial Institution (U),United Kingdom,5
+Financial Services (P),United Kingdom,5
+First USA,United States,5
+Frontier Research System for Global Change,Japan,5
+Fujitsu Services,United Kingdom,5
+GMO GPU Cloud,Japan,5
+GanSu Advanced Computing Center,China,5
+Geco-Prakla,United Kingdom,5
+Government,Sweden,5
+HP Financial Services,United States,5
+Heavy Industry Company,Japan,5
+Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg,Germany,5
+High Performance Computing Center,Canada,5
+Holland Computing Center at PKI,United States,5
+Honda of America,United States,5
+IBM Benchmark and Enablement Center,United States,5
+IBM Japan Ltd.,Japan,5
+IBM/US Army Research Laboratory (ARL),United States,5
+INRIA-Lorraine/Centre Charles Hermite,France,5
+IRISA,France,5
+IT Provider,India,5
+IT Service Provider,India,5
+IT Service Provider,Israel,5
+IT Service Provider,Spain,5
+Icahn School of Medicine at Mount Sinai,United States,5
+Instituto Tecnológico y de Energías Renovables S.A.,Spain,5
+Intel Corporation SCTO HPC,United States,5
+Internet,Japan,5
+Internet Company M,China,5
+Internet Service K,China,5
+Iowa State University,United States,5
+Itellium Systems,Germany,5
+Japan Institute of Advanced Technology,Japan,5
+Kaiser Foundation,United States,5
+Kajima Corporation,Japan,5
+Korea Telecom,"Korea, South",5
+Logistic Services (C),Germany,5
+Los Alamos National Laboratory /CNLS,United States,5
+MIPS Technologies Inc. - Silicon Graphics,United States,5
+Manufacturing Company,Sweden,5
+Metallurgical Industry Co.,United States,5
+Meteorological Research Institute (MRI),Japan,5
+Michelin,France,5
+NHN CLOUD Corporation,South Korea,5
+"NIWS Co, Ltd",Japan,5
+NVIDIA Corporation,Israel,5
+National Geographic Agency,Japan,5
+Network Company,India,5
+Nihon University,Japan,5
+Nscale Glomfjord DC,Norway,5
+OR Telematique,France,5
+OfficeMax,United States,5
+Oracle/IBM,France,5
+PTT Exploration and Production Public Company Limited,Thailand,5
+Paine Webber,United States,5
+Paradigm Geophysical,United States,5
+Qingdao National Laboratory for Marine Science and Technology,China,5
+Renaissance Computing Institute (RENCI),United States,5
+SHARCNET - University of Western Ontario,Canada,5
+SPGrid,China,5
+Sears,United States,5
+Semiconductor Company (L),India,5
+Shanghai Jiaotong University,China,5
+ShopKo Stores,United States,5
+"Sinopec ShengLI Oilfield Branch Company, Geophysical Research Institute",China,5
+Southern Ontario Smart Computing Innovation Consortium/University of Toronto,Canada,5
+Telecommunication Company,Germany,5
+Telecommunications,Italy,5
+Telkom LTD,United Kingdom,5
+The University of Nottingham,United Kingdom,5
+The Wellcome Trust Sanger Institute,United Kingdom,5
+TotalFinaElf,France,5
+"Ubilink.AI CO., LTD",Taiwan,5
+United Institute of Informatics Problems,Belarus,5
+Universidad Autonoma Metropolitana,Mexico,5
+Universitaet Freiburg,Germany,5
+Universitaet Kaiserslautern,Germany,5
+Universitaet Koeln,Germany,5
+University of California - Santa Cruz,United States,5
+University of Cincinnati,United States,5
+University of Duisburg-Essen,Germany,5
+University of Liverpool,United Kingdom,5
+University of New Mexico,United States,5
+University of Notre Dame,United States,5
+University of Southern Denmark,Denmark,5
+VSC / Flemish Supercomputer Center,Belgium,5
+Verisign,United States,5
+Veritas DGC,United Kingdom,5
+Volvo Car Group,Sweden,5
+Whirlpool,United States,5
+White Sands Missile Range National Directorate,United States,5
+iVEC,Australia,5
+2 The Mart,United States,4
+AGIP,Italy,4
+APAC Hong Kong (EHU),Netherlands,4
+AVNET Computer,United States,4
+Abbey National,United Kingdom,4
+Academia Sinica,Taiwan,4
+Advanced Info Service,Thailand,4
+American Museum of Natural History,United States,4
+Arabian American Oil Company,United States,4
+Arco Oil and Gas Company,United States,4
+Arizona State University HPCI / Translational Genomics Research Institute HPBC,United States,4
+Arizona State University High Performance Computing  Center,United States,4
+Automotive Company,United Kingdom,4
+Automotive Company (),United Kingdom,4
+Autonation,United States,4
+Azure East US 2,United States,4
+BMW Sauber F1,Switzerland,4
+Banking,Netherlands,4
+Beijing B2C Internet Service,China,4
+Bio Informatics Institute,Singapore,4
+Booz-Allen & Hamilton,United States,4
+Brandeis University,United States,4
+Braun GmbH,Germany,4
+British Aerospace,United Kingdom,4
+Brookhaven National Laboratory,United States,4
+C.O.R.E. Digital Pictures Inc,Canada,4
+CALMIP / University of Toulouse,France,4
+CIEMAT,Spain,4
+CLUMEQ - Université Laval,Canada,4
+Cardiff University - ARCCA,United Kingdom,4
+Cedel Bank,Luxembourg,4
+Central China Normal University,China,4
+Chase Manhattan,United Kingdom,4
+Chendu SC Center,China,4
+China Electric Power Research Institute,China,4
+Chinese Institute of Meteorology,China,4
+Clemson University Computational Center for Mobility Systems,United States,4
+Cloud Provider,Brazil,4
+Compute Canada/WestGrid/University of Calgary,Canada,4
+Computer Manufacturer,United States,4
+Computer Technology Integrator (CTI),Japan,4
+Concat AG,Germany,4
+Convergys Corporation,United States,4
+Convex,United States,4
+"CyberAgent, Inc.",Japan,4
+Data Management,United States,4
+Department of Employment and Workplace Relations,Australia,4
+Deutsche Bank,Switzerland,4
+Digital Media Company (G),India,4
+Distribution,France,4
+Duke University,United States,4
+Durham University,United Kingdom,4
+E&P Company (A),United Kingdom,4
+Eidgenoessische Technische Hochschule,Switzerland,4
+Electronic Industry,United States,4
+Entertainment Company,United States,4
+Equiva,United States,4
+European Space Agency (ESRIN),Italy,4
+FPT AI Factory Japan,Japan,4
+FPT AI Factory Vietnam,Vietnam,4
+Fiat,Italy,4
+Ford,Germany,4
+Forsythe & Mcarthur,United States,4
+Fraunhofer ITWM,Germany,4
+GFTA,Germany,4
+GSF,Germany,4
+GSI Helmholtz Center,Germany,4
+GWA Web,United States,4
+Galactic Computing (Shenzhen) Ltd.,China,4
+Geophysics Company,Switzerland,4
+Geoscience (A),China,4
+Government Agency,United States,4
+Government Contractor,United States,4
+Government Research Center,China,4
+Grupa Allegro,Poland,4
+HSCB,United Kingdom,4
+Hiroshima University,Japan,4
+Hitachi IPD Jigyobu (SP-OEM),Japan,4
+Hitachi Ltd. Energy Res. Lab.,Japan,4
+Hitachi Ltd. SICD,Japan,4
+Hitachi RCS,Japan,4
+Hospital for Sick Children/University of Toronto,Canada,4
+Humantel,Portugal,4
+Hutchison H3G,United Kingdom,4
+Hyundai,"Korea, South",4
+IBM Credit Corporation,United States,4
+IPE-HPC,China,4
+"ISSC, Unisource",United States,4
+IT Service Provider,Netherlands,4
+IT Services,Netherlands,4
+IT Services Provider,"Korea, South",4
+IT Telecom S.P.A.,Italy,4
+Imperial College ICT HPC,United Kingdom,4
+Indian Institute of Science,India,4
+Indian Institute of Technology Delhi,India,4
+Institute for Molecular Science/ Okazaki Nat. Res. Institute,Japan,4
+Institute of Genomics and Integrative Biology,India,4
+Intel Corporation ORTO HPC,United States,4
+InterUniversity,Israel,4
+Internet Company W,China,4
+Japan Atomic Energy Research/Tokai Research Establishment,Japan,4
+Jefferson Lab,United States,4
+Jside.Com,Japan,4
+KSR,United States,4
+Keio Daigaku University,Japan,4
+Koeln Universitaet,Germany,4
+Kone,Belgium,4
+Korea Institute of Science and Technology Information,"Korea, South",4
+Kwiksave,United Kingdom,4
+Life Science (C),United States,4
+Lobachevsky State University of Nizhni Novgorod,Russia,4
+Manufacturing,"Korea, South",4
+Manufacturing Company (F),Italy,4
+Manufacturing Company A,Germany,4
+Martin-Luther Universitaet Halle-Wittenberg,Germany,4
+Maryland Advanced Research Computing Center,United States,4
+Matsushita Electric,Japan,4
+Media & Entertainment (B),United States,4
+Metro MGI Informatik,Germany,4
+Michigan State University,United States,4
+Microsoft Windows Azure,United States,4
+NA Simulation,Japan,4
+NEC Computer Techno (KK),Japan,4
+NHN Cloud,South Korea,4
+NOAA/Earth Science Research Laboratory/GSD,United States,4
+Nanyang Technological University,Singapore,4
+Nasza Klasa,Poland,4
+National Centre for Nuclear Research,Poland,4
+National Institute of Advanced Industrial Science and Technology,Japan,4
+"National Research Centre ""Kurchatov Institute""",Russia,4
+National Reserve Bank,Russia,4
+National University of Singapore,Singapore,4
+Nestec S.A.,Switzerland,4
+Network Company (B),United States,4
+Nihon Genken Tokai,Japan,4
+Nippon University,Japan,4
+Northern Data Group,United Kingdom,4
+Oil Company,Canada,4
+Okayama University,Japan,4
+One2One,United Kingdom,4
+OpenPSL Ltd.,United Kingdom,4
+Optus Communications,Australia,4
+Osaka University - Institute Laser Eng,Japan,4
+Oxford Supercomputing Centre,United Kingdom,4
+PCS Health Systems,United States,4
+PEZY Computing K.K.,Japan,4
+PGS,Australia,4
+PGS Tensor,United States,4
+"Penguin Computing, Inc.",United States,4
+Petro Canada,Canada,4
+Petro China,China,4
+Petroleum Company (D),China,4
+Petroleum Company (F),Netherlands,4
+Petroleum Company (H),China,4
+Postbank,Germany,4
+Pratt and Whitney,Canada,4
+Prudential Insurance,United Kingdom,4
+Public Sector,China,4
+Queensland Parallel Supercomputing Facility,Australia,4
+RUG (Rijksuniversiteit Groningen),Netherlands,4
+RWE,Germany,4
+RZG/Max-Planck-Gesellschaft MPI/IPP,Germany,4
+RandomHouse,United States,4
+Raytheon/US Army,United States,4
+Rensselaer Polytechnic,United States,4
+Rika dai,Japan,4
+Rutgers Discovery Informatics Institute,United States,4
+SARL International,Germany,4
+SCT Velizy,France,4
+SDH,Germany,4
+SERC,United States,4
+SICAN,Germany,4
+Sanyo Electric,Japan,4
+"Scalable Systems Group, Dell Computer",United States,4
+Sears Roebuck,United States,4
+Semiconductor Company (K),Malaysia,4
+Semiconductor Company (R),Taiwan,4
+Semiconductor Company (S),Taiwan,4
+Service Company,Japan,4
+Service Provider,France,4
+Shell Intl. Petroleum,Netherlands,4
+Simon Fraser University/Digital Research Alliance of Canada,Canada,4
+Simulation Cloud Service A,China,4
+Site Experimental Hyperparallelisme (SEH/ETCA),France,4
+Software Company MAU,Australia,4
+South Australian Partnership for Advanced Computing (SAPAC),Australia,4
+Special Systems,United States,4
+Sumitomo Metal Industries,Japan,4
+Superconducting Supercollider Lab,United States,4
+Support Net Inc,United States,4
+System Integrator,United States,4
+System Integrator (A),Taiwan,4
+TU Berlin,Germany,4
+Taiyuan Advanced Computing Center,China,4
+Technische Universitaet Braunschweig,Germany,4
+Technische Universitaet Graz,Austria,4
+Telco,Canada,4
+Telecommunication Company,South Africa,4
+Texas Instruments,United States,4
+The Aeronautical Res. Inst. of Sweden,Sweden,4
+The University of Florida High-Performance Computing Center,United States,4
+Tokai University,Japan,4
+Tokyo University - Medical Lab,Japan,4
+Tomsk State University,Russia,4
+Toritsu Kagaku Gijutsu University,Japan,4
+Total Exporation Production,France,4
+UBS AG,Switzerland,4
+UCSD/Cal-IT^2/SDSC,United States,4
+US Department of the Treasury,United States,4
+US West Communications,United States,4
+University,China,4
+University Groningen,Netherlands,4
+University of Calgary,Canada,4
+University of Colorado - CAPP,United States,4
+University of Indiana,United States,4
+University of New South Wales,Australia,4
+University of South Carolina,United States,4
+University of Tennessee,United States,4
+University of Victoria,Canada,4
+University of Zuerich,Switzerland,4
+Vanderbilt University,United States,4
+Vastar,United States,4
+Viag Interkom,Germany,4
+Virginia Social,United States,4
+Wuhan University,China,4
+Xin Jiang Oil,China,4
+o.tel.o,Germany,4
+A*STAR Computational Resource Centre,Singapore,3
+ABN AMRO,United Kingdom,3
+AI Informatics GmbH (AII),Austria,3
+"AI Technology Center, Tokyo University of Technology",Japan,3
+ANSTO,Australia,3
+AT&T CFO,United States,3
+Advanced Geophysical,United States,3
+Aerospace Company (C),Germany,3
+Agency for Defense and Development,"Korea, South",3
+Airline,United Kingdom,3
+Alabama Supercomputer Center,United States,3
+Amerada Hess,United States,3
+American Express,Belgium,3
+Aoyama Gakuin University,Japan,3
+Armstrong Labs,United States,3
+Atraxis AG,Switzerland,3
+Australian Centre for Advanced Computing and Communications,Australia,3
+Automotive Company,Sweden,3
+Automotive Manufacturer (C),United States,3
+Automotive Services,United States,3
+Axone,France,3
+BETTY-HOLBERTON,United States,3
+BMW AG/ Rolls-Royce,Germany,3
+BOUYGTEL,France,3
+BP Exploration Inc./U.S.,United States,3
+BRS STF,United States,3
+Banca Sella,Italy,3
+Banco Azteca,Mexico,3
+Bank (S1),Spain,3
+Banking B,Switzerland,3
+Battelle Software,United States,3
+Beijing Social Insurance,China,3
+Beyond.pl,Poland,3
+Biotech Company (A),United Kingdom,3
+Boeing - Rocketdyne Power and Propulsion,United States,3
+Bowie State University,United States,3
+Brown University,United States,3
+Bulgarian State Agency for Information Technology and Communications (SAITC),Bulgaria,3
+Bundesanstalt fuer Wasserbau,Germany,3
+CALMIP / University of Toulouse - CNRS,France,3
+CASPUR,Italy,3
+CEG Gramat,France,3
+CERCA,Canada,3
+CIGNA,United States,3
+CLUMEQ - Universit Laval,Canada,3
+CMCC,China,3
+CSIR Centre for Mathematical Modelling and Computer Simulation,India,3
+Cambridge University - COSMOS,United Kingdom,3
+Carrefour,Spain,3
+Catholic University of Leuven,Belgium,3
+Centre Etude Nucleaire,France,3
+Centre de Res. Inform. de Haute Normandie (CRIHAN),France,3
+Centro Italiano Ricerche Aerospaziali (CIRA),Italy,3
+Centro de Supercomp. de Galicia,Spain,3
+Chiba University,Japan,3
+Chip Manufacturer (D),United States,3
+Citibank,Singapore,3
+Commissariat a l'Energie Atomique (CEA)/CESTA,France,3
+Communications Company (P1),Poland,3
+Compagnie Generale de Geophysique (CGG),Indonesia,3
+Compute Canada/WestGrid/University of British Columbia,Canada,3
+Consumer Goods,Australia,3
+"DCSC, University of Copenhagen",Denmark,3
+DGIST Supercomputing & Big Data Center,"Korea, South",3
+DOE/Oak Ridge National Laboratory,United States,3
+Data Center (A),Hong Kong,3
+Data Warehouse,United States,3
+Deluxe Check,United States,3
+Deutsche Bahn AG,Germany,3
+Digital Media,Singapore,3
+Dream Quest,United States,3
+Dupont,United States,3
+Dutchtone,Netherlands,3
+E*Trade,United States,3
+E-Security - Selex Elsag,Italy,3
+ELF Aquitaine,France,3
+EPS,United States,3
+EVE Bank,Switzerland,3
+Ecole Normale Superieure,France,3
+Elice Inc.,South Korea,3
+Energy Company (B),Netherlands,3
+Equifax,United States,3
+Ericsson,Sweden,3
+FT USEI,France,3
+FU Berlin,Germany,3
+FUNB,United States,3
+Financial Institution,Spain,3
+Financial Institution (D),United States,3
+Financial Institution (S2),Spain,3
+Financial Securities,United States,3
+Financial Services,United Kingdom,3
+Financial Services,United States,3
+Financial Services Company (E),United States,3
+Financial Services Company (G),China,3
+Flemish Supercomputer Center,Belgium,3
+"Fraunhofer Institut, Ernst-Mach Institute",Germany,3
+GNT Finland Oy,Finland,3
+GSI,Germany,3
+Genentech,United States,3
+General Electric - Aircraft Eng,United States,3
+General Motors/Research Environment Staff,United States,3
+Geodis Wilson Oy,Finland,3
+George Washington University,United States,3
+Geoscience (G),India,3
+Geoscience (Q),France,3
+Glaxo Wellcome,United States,3
+Government Insttitution,China,3
+HWW/Universitaet Stuttgart & DLR,Germany,3
+Hewlett Packard,France,3
+Hewlett Packard,Germany,3
+High Performance Computing Virtual Laboratory,Canada,3
+Hilti,Liechtenstein,3
+Hitachi Ltd. SSD,Japan,3
+Hitachi Micro Systems,United States,3
+Honeywell Aerospace,United States,3
+Houston Area Research Center,United States,3
+Huapu Information Technology,China,3
+Hughes Space & Communication,United States,3
+IBM Development Engineering,France,3
+IBM/ECMWF,United States,3
+ICFD,Japan,3
+ID-IMAG / INRIA Rhone-Alpes,France,3
+IKON,United States,3
+INFN-CNAF,Italy,3
+IS Informationssysteme II,Germany,3
+ISSC,United Kingdom,3
+IT Service Provider,Malaysia,3
+IT Service Provider (C),Belgium,3
+Indian Institute of Technology Madras,India,3
+Industry,United States,3
+Institute of Computational Fluid Dynamics,Japan,3
+Instituto Mexicano del Seguro Social,Mexico,3
+Intel CAD,United States,3
+Intel SSD Development Centers,Germany,3
+Internet Service Provider,Italy,3
+Istanbul Technical University (ITU),Turkey,3
+Itochu Techno-Science Corp.,Japan,3
+JCCWC,United States,3
+"JSC ""Kazakhtelecom""",Kazakhstan,3
+Jackson State University,United States,3
+Japan Advanced Institute of Science and Technology,Japan,3
+Jeraisy Computer and Communication Services,Saudia Arabia,3
+Johannes Kepler University of Linz,Austria,3
+John Alden Insurance,United States,3
+Kawasaki Steel,Japan,3
+Kroger,United States,3
+L.L.Bean,United States,3
+LG-EDS Systems,"Korea, South",3
+Leibniz-Rechenzentrum,Germany,3
+Lockheed Martin Energy Systems/ORNL Y-12,United States,3
+Lockheed-GOODYEAR,United States,3
+Logicon,United States,3
+Loral,United States,3
+Lufthansa,Germany,3
+Lufthansa Infratec GmbH,Germany,3
+METCASH Trading Ltd.,United Kingdom,3
+"MIT/MGHPCC Holyoke, MA",United States,3
+MS Financing,United States,3
+Madentech,United States,3
+Main Computing Center of Roshydromet,Russia,3
+Manufacturing Company,India,3
+Manufacturing Company (A),Sweden,3
+Marathon Oil Company,United States,3
+Max-Planck-Gesellschaft MPI/Fritz-Haber-Institut,Germany,3
+Maximus,United States,3
+Merck,Germany,3
+Merck and Company,United States,3
+Meteorological Service,China,3
+Microsoft Windows HPC Group,United States,3
+Mobil,United States,3
+Mobile Network Provider,United States,3
+Moscow State University,Russia,3
+NAC RE International,United States,3
+NACF,"Korea, South",3
+NADC,United States,3
+NITEC,Kazakhstan,3
+NPAC,United States,3
+NSWC,United States,3
+NTT DATA Japan Corp.,Japan,3
+Nagasaki University,Japan,3
+"NanJing Institute of Geophysical Prospecting, PEPRIS, SINOPEC",China,3
+Nanyang Technological University - BIRC,Singapore,3
+National Astronomical Observatory of Japan (NAOJ),United States,3
+National Center for Genome Resources,United States,3
+National Fusion Research,Japan,3
+National Supercomputing Research Center (NSRC),Singapore,3
+Netwok Equipment Provider,Finland,3
+Netwok Equipment Provider,Germany,3
+NewSky,"Korea, South",3
+News International,United Kingdom,3
+Nikko Securities,Japan,3
+Nippon Steel,Japan,3
+Northwestern University,United States,3
+Oil Company,United States,3
+Omnitel Vodafone,Italy,3
+"Osaka Gas., Ltd",Japan,3
+Oy Saimaa Lines LTD,Finland,3
+P&O NedLloyd,United Kingdom,3
+PDO,Oman,3
+PGS,Egypt,3
+Pacific Bell,United States,3
+Peking Univeristy,China,3
+Pemex Gas,Mexico,3
+Petroleum Company (B),United States,3
+Philipps University of Marburg,Germany,3
+"Poznan Supercomputing and Networking Center, Institute of Bioorganic Chemistry",Poland,3
+Procter and Gamble,United States,3
+Public Cloud Service A,China,3
+Public Cloud Service B,China,3
+Q Application Varwest,United States,3
+Qualcomm,United States,3
+RAG Informatik,Germany,3
+RCN Inc.,United States,3
+Rakuten,Japan,3
+Recruit,Japan,3
+Repsol YPF,United States,3
+Research,France,3
+Research Company C,Sweden,3
+Research Institution,Spain,3
+Right Media Inc,United States,3
+Rockwell,United States,3
+Rolls-Royce PLC,United Kingdom,3
+Roshydromet,Russia,3
+"Rutgers University, Department of Physics & Astronomy",United States,3
+SARA/IC3A (Stichting Academisch Rekencentrum),Netherlands,3
+SK Global,"Korea, South",3
+SOGEI,Italy,3
+Samsung Electronics DS,"Korea, South",3
+Samsung Fire & Insurance,"Korea, South",3
+Sardegna Ricerche,Italy,3
+Saudi Aramco,Saudia Arabia,3
+Saxony Developments Ltd,China,3
+Schering,Germany,3
+Schlumberger Doll Research,United States,3
+Schlumberger Well Services,United States,3
+Science and Technology Facilities Council - Rutherford Appleton Laboratory,United Kingdom,3
+Semiconductor Company,Taiwan,3
+Semiconductor Company,United States,3
+Senshu University,Japan,3
+Service Provider  (S),China,3
+Services Company (S),Japan,3
+"Shakti Cloud, Yotta Data Services Private Limited",India,3
+Shell USA,United States,3
+Shenzhen University,China,3
+Siberian National University,Russia,3
+Sikorsky,United States,3
+Social NW Provider,United States,3
+Societe Generale,France,3
+Software Company (M),India,3
+Software Company (M) SA,South Africa,3
+Software Company MFR,France,3
+Sony Online Gaming,United States,3
+Stanford University/High Energy Physics,United States,3
+State University of New York,United States,3
+Sumitomo Rubber Industries,Japan,3
+Sun Solution Center for HPC,United States,3
+Super Computer Center in Guangzhou,China,3
+Sylvest Management Systems,United States,3
+Syracuse University,United States,3
+T-Online,Germany,3
+TEC,United States,3
+TELUS,Canada,3
+TU  Dortmund,Germany,3
+Tech Pacific Exports C,India,3
+Technical University,Netherlands,3
+Technical University of Kosice,Slovakia,3
+Technische Universitaet Magdeburg,Germany,3
+TeleComputing ASA,Norway,3
+Telecommunication Company,Australia,3
+Telecommunication Company,France,3
+Telecommunications Equipment,Finland,3
+Telekom Austria,Austria,3
+Telemar,Brazil,3
+Texaco,United States,3
+Texas Instruments,France,3
+Tii,United Arab Emirates,3
+Titan Secure,United States,3
+"Tohoku University, Kohgaku-bu",Japan,3
+Tulane University,United States,3
+UCWeb,China,3
+ULC,United States,3
+UNITE,Netherlands,3
+UPS,United States,3
+US Naval Underwater Weapons Center,United States,3
+Ufa State Aviation Technical University,Russia,3
+Universitaet Dortmund,Germany,3
+Universitaet Hamburg,Germany,3
+Universitaet Kiel,Germany,3
+Universitaet Koeln/DLR,Germany,3
+Universitaet Magdeburg,Germany,3
+Universitaet Ulm,Germany,3
+University (A),China,3
+University of Birmingham,United Kingdom,3
+University of Bonn,Germany,3
+University of British Columbia,Canada,3
+University of Canterbury,New Zealand,3
+"University of Gdansk, CI Task",Poland,3
+University of Georgia,United States,3
+University of Miami,United States,3
+University of Nevada at Las Vegas,United States,3
+University of Oregon,United States,3
+University of Shanghai,China,3
+University of Valencia,Spain,3
+Universität Ulm/ Universität Konstanz,Germany,3
+Vodafone,Spain,3
+WIND Telecom S.P.A.,Italy,3
+West Virginia University,United States,3
+Wirth Adolf GmBH,Germany,3
+Zuse Institute Berlin,Germany,3
+Zydeco Energy,United States,3
+A&P,United States,2
+ABSA,South Africa,2
+AG Edwards,United States,2
+ASEAN-Korea HPC Facility in Indonesia,Indonesia,2
+AT&T BMD,United States,2
+AT&T Bell Laboratories,United States,2
+AT&T CDW,United States,2
+AT&T CMD,United States,2
+ATAC,France,2
+Access Graphics,United States,2
+Advanced Inst. for Science,Japan,2
+Advanced Technology Center,Japan,2
+Aerospace Company (E),France,2
+Africa Data Centres – CPT1,South Africa,2
+Agency for Health Care Administration,United States,2
+Air Force/Phillips Lab,United States,2
+Airline,United States,2
+Airtel Movil S.A.,Spain,2
+Alestra,United States,2
+"Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research",Germany,2
+Algol Products,Italy,2
+Alliant Energy,United States,2
+Allianz Versicherungsgruppe,Germany,2
+AltaVista,United States,2
+Amdocs Software Systems,United Kingdom,2
+Ameritech,United States,2
+Amgen Inc.,United States,2
+Apple Computer Inc.,United States,2
+Argonne National Laboratory - CNM,United States,2
+Argonne National Laboratory - DIS,United States,2
+Artmedia Berlin,Germany,2
+Auchan,France,2
+Automotive Company,United States,2
+Automotive Manufacturer (B),Japan,2
+Avaya,United States,2
+Avon Products,United States,2
+BC Tel,Canada,2
+Bank,France,2
+Banking,United States,2
+Baylor College of Medicine,United States,2
+Bechtle Data AG,Germany,2
+Beijing Founder Century Information Systems Co.,China,2
+Beijing Quanhu Communication Signal Research and Design Institute,China,2
+Bellcore,United States,2
+Biomolecular Eng. Research Institute,Japan,2
+Boeing IDS Group,United States,2
+Boeing Shared Services,United States,2
+Bombardier Aerospace,Canada,2
+Boston University School of Medicine,United States,2
+British Gas,United Kingdom,2
+Bundesamt fÃ¼r Seeschiffahrt und Hydrographie (BSH),Germany,2
+CANTV/GTE,Venezuela,2
+CERT - Centre of Excellence for Applied Research and Training,United Arab Emirates,2
+CGI,United States,2
+CINVESTAV,Mexico,2
+CNR-Napoli,Italy,2
+COMDIRECT Bank AG,Germany,2
+CSX Technology,United States,2
+CWI/Centrum voor Wiskunde en Informatica,Netherlands,2
+Cable Wireless,United States,2
+California institute of Technology,United States,2
+Canon,United States,2
+Canon Sales,Japan,2
+Capital One Services,United States,2
+Carl von Ossietzky University of Oldenburg,Germany,2
+CeSViMa - Centro de Supercomputacin y Visualizacin de Madrid,Spain,2
+"Center for Astrophysics and Supercomputing, Swinburne UT",Australia,2
+Centre Interuniversitaire de Calcul de Toulouse,France,2
+Chuodai Riko,Japan,2
+Citibank,United States,2
+Classified,China,2
+Classified,Netherlands,2
+Classified,Russia,2
+Classifified,United States,2
+Coleman Research,United States,2
+Coles Myer,Australia,2
+Colgate-Palmolive,United States,2
+Colorado School of Mines/Golden Energy Computing Organization,United States,2
+Columbia Law School,United States,2
+Comdisco,United States,2
+CompuCom Systems Inc,United States,2
+Compute Canada/WestGrid/UBC,Canada,2
+Computer Design & Integra,United States,2
+Consulting,United Kingdom,2
+Consulting Company (B),Netherlands,2
+Consumer Industry,Germany,2
+Continental Teves AG,Germany,2
+Core42,United States,2
+Corporacion Digitel CA,Venezuela,2
+Correios Telegrafos,Brazil,2
+Credite Lyonnais,France,2
+DOD/Defense Nuclear Agency,United States,2
+Daewoo Motors,"Korea, South",2
+Daihatsu Motor Company,Japan,2
+Data Center (D),Austria,2
+Decision Science Appl.,United States,2
+Defence Agency Land,Japan,2
+Dell HPC Innovation lab,United States,2
+Delta Technology,United States,2
+Dial Corporation,United States,2
+Dickens/FM,United States,2
+Digital Content Provider,Australia,2
+Digital Insight,United States,2
+Digital Media (J),United States,2
+Digital Media (K),United Kingdom,2
+Disney World,United States,2
+Diversa,United States,2
+DoD,United States,2
+DoD Classified,United States,2
+Dregis (Dresdner global IT services),Germany,2
+Dresdner Bank,Germany,2
+E-commerce,Japan,2
+E4 Computer Engineering,Italy,2
+EADTB,United States,2
+EDS/ SAP,United States,2
+EPPE,Spain,2
+ERDC ORC,United States,2
+Einstein Tec. Ind.,Taiwan,2
+Electrionic Industry,United Kingdom,2
+Eltra,Israel,2
+Energy Company (E),China,2
+Energy Company (F),United States,2
+EuroHPC/GRNET (National Infrastructures for Research and Technology),Greece,2
+EuroHPC/NAISS (National Academic Infrastructure for Super­computing in Sweden),Sweden,2
+European Patent Office,Germany,2
+Eurotel Praha,Czech Republic,2
+Exeter University,United Kingdom,2
+FBI,United States,2
+FDK Corporation,Japan,2
+FT UEI Antony,France,2
+Fannie Mae Mortgage,United States,2
+Federal Home Loan Mortgage Corp.,United States,2
+Federal University of Rio de Janeiro - NCE,Brazil,2
+Finance Company,Japan,2
+Finance Corp. (A),Japan,2
+Finance L,United Kingdom,2
+Financial Company,Japan,2
+Financial Corporation (A),United States,2
+Financial Corporation (B),United States,2
+Financial Institute,France,2
+Financial Service Provider,France,2
+Financial Services Company (E),China,2
+Financial Services Company (S),China,2
+First Data Resources,United States,2
+First Interstate Bank,United States,2
+First Union National Bank,United States,2
+Ford Motor Company,United Kingdom,2
+Forschungszentrum Karlsruhe,Germany,2
+French Industries,France,2
+Fuji Denki Kagaku,Japan,2
+Fujitsu (FECIT),United Kingdom,2
+Fukuoka University,Japan,2
+GE Capital,United States,2
+GEOVOR,Germany,2
+GMAC,United States,2
+GRS (Gesellschaft fuer Reaktorsicherheit),Germany,2
+Galileo International LLC,United States,2
+George Mason University,United States,2
+Geoscience (C),India,2
+Geoscience (F),India,2
+Geoscience (I),China,2
+Geoscience (J),China,2
+Geoscience (P),Malaysia,2
+Geoscience (U),Egypt,2
+Gold Star LG,"Korea, South",2
+Goodyear - Technical Center,Luxembourg,2
+Government,Japan,2
+Government,"Korea, South",2
+Government (I),China,2
+Government Department,China,2
+Grumman Aerospace Corporation,United States,2
+Grumman Johnson Space Center,United States,2
+HHMI - Janelia Farm Research Campus,United States,2
+HMC,"Korea, South",2
+HP Financial Services,Germany,2
+"HPCCC, Hong Kong Baptist University",Hong Kong,2
+HPE,United States,2
+HSBC (Hongkong Shanghai Banking Corporation),France,2
+Hardware and Services Company (I),United States,2
+Hartford Fire,United States,2
+Hefei Internet Company,China,2
+HeiLongJiang Mobile BOSS,China,2
+Hewlett Packard,United Kingdom,2
+Hill's Pet Food,United States,2
+Hino Motor,Japan,2
+Hitachi Ltd. Adv. Res. Lab,Japan,2
+Hitachi Ltd. Cent. Res. Lab.,Japan,2
+Hitachi Ltd. STRD,Japan,2
+Hitachi Zosen Corp.,Japan,2
+Hong Kong Polytechnic University,Hong Kong,2
+Hosei University,Japan,2
+Household International,United States,2
+Hutchison H3G,Italy,2
+Hutchison Telecom,France,2
+Hutchison Telecom,Hong Kong,2
+Hutchison Telecommunications,Japan,2
+IB Solution,France,2
+IBM,Italy,2
+IBM - Thomas Watson Research Center - Deep Blue,United States,2
+IBM Geoscience Center,United States,2
+IBM Semantic Computing Services at Almaden Research,United States,2
+ICAM/Alcatel,France,2
+IFREMER,France,2
+IGS/CRM,United States,2
+IIS,United States,2
+INEM,Spain,2
+IT Consulting,United States,2
+IT Service Provider,Russia,2
+IT Service Provider (),France,2
+IT Services (E),United States,2
+ITS Information Tech,Italy,2
+ITS SRL Torino,Italy,2
+IUCC/HPCU,Israel,2
+Idaho National Engineering Laboratory,United States,2
+Imperial College London,United Kingdom,2
+Incyte Pharma,United States,2
+Industrial Classified,Japan,2
+Industrial Classified (B),Singapore,2
+Infineon,Germany,2
+Institute Mediterraneen de Technologie,France,2
+Institute for Defense Analysis,United States,2
+Institute of Engineering Mechanics,China,2
+"Institute of Mathematical Sciences, C.I.T Campus",India,2
+"Institute of Modern Physics (IMP), Chinese Academy of Sciences",China,2
+Institute of Physical and Chemical Research (RIKEN),Japan,2
+Instituto Latinoamericano,Mexico,2
+Instituto Mexicano del Petroleo,Mexico,2
+Intel SSD Development Centers,United Kingdom,2
+Interdisciplinary Centre for Mathematical and Computational Modelling,Poland,2
+Internet Company (Y),China,2
+Internet Company S (BeiJing),China,2
+Internet Service Provider,United States,2
+Isuzu Motor,Japan,2
+Japan Atomic Energy Agency(JAEA) / Quantum and Radiological Science and Technology(QST),Japan,2
+Japan Information Processing Service,Japan,2
+Jeis Tokyo Shiten,Japan,2
+Jilin University,China,2
+Johnson & Johnson,United States,2
+Joy Technologies,United States,2
+KDDI CORPORATION,Japan,2
+KFK,Germany,2
+KISTI Supercomputing Center,South Korea,2
+KLA Instruments Semiconductor,United States,2
+KPMG Peat Marwick,United States,2
+Kakao,South Korea,2
+Kansai University,Japan,2
+King Abdulaziz University,Saudi Arabia,2
+King Abdullah University of Science and Technology,Saudia Arabia,2
+Kirin Beer,Japan,2
+Kissei Pharmaceutical,Japan,2
+Kogiin Kagiken,Japan,2
+Komatsu MFG,Japan,2
+Korean Bank,"Korea, South",2
+Korean Meteorological Administration,South Korea,2
+LSI Logic,United States,2
+La Caixa,Spain,2
+Leeds N8,United Kingdom,2
+Life Science (A),United Kingdom,2
+Lincoln Electric,United States,2
+Littlewoods,United Kingdom,2
+Lloyds TSB,United Kingdom,2
+Logical Networks,United States,2
+Lucent Technologies,United States,2
+MD Anderson,United States,2
+MIT Media Lab,United States,2
+"MIT, Lab for Computer Science",United States,2
+MOE Nobeyama Observatory,Japan,2
+MOE Space Science Research,Japan,2
+Mannesmann Arcor,Germany,2
+Manufacturing Company (G),United States,2
+Manufacturing Company (I),United States,2
+Marion Merrell Dow Inc,United States,2
+Maryville Data Systems,United States,2
+Max-Planck Institute for biophysical Chemistry,Germany,2
+Max-Planck-Gesellschaft MPI/Eisenforschung,Germany,2
+Max-Planck-Gesellschaft MPI/Festkoerperforschung,Germany,2
+Media,Spain,2
+Medical Company,United States,2
+Memory Set S.A.,Spain,2
+Ministry of Digital Technologies of the Republic of Uzbekistan,Uzbekistan,2
+Mitsubishi UFJ Securities,Japan,2
+Monsanto,United States,2
+Montgomery Ward,United States,2
+Météo France,France,2
+NASA/Johnson Space Center,United States,2
+NBS,United States,2
+NEC Daito Supercomputer Center,Japan,2
+NEC Research Laboratories,Japan,2
+NERSC/LBNL/Berkeley Labs,United States,2
+NRIC,Australia,2
+NVON BV,Netherlands,2
+Nabisco,United States,2
+Nara Institute of Science and Technology (NAIST),Japan,2
+National Association of Securities,United States,2
+National Car Rental,United States,2
+National Information Infrastructure Development,Hungary,2
+National Institute for Space Research/CPTEC,Brazil,2
+National Institute for Water and Atmospheric Research,New Zealand,2
+National Institute of Water and Atmospheric Research,New Zealand,2
+National Library of Australia,Australia,2
+National Research Counsil,Canada,2
+National Semiconductors,United States,2
+National Space Observatory,Japan,2
+National SuperComputer Center in Tianjin/NUDT,China,2
+New South Wales Center for Par. Comp.,Australia,2
+New Zealand Dairy Board,New Zealand,2
+Nihon Sun,Japan,2
+Nihon Synopsis,Japan,2
+Nippon Denso,Japan,2
+Norsk Hydro,Norway,2
+Northeastern University,China,2
+"Numazu Complex, Fujitsu Limited",Japan,2
+OEDIV OETKER,Germany,2
+Oil Company,France,2
+Okinawa Institute of Science and Technology,Japan,2
+Omniture,United States,2
+Oracle,Japan,2
+Origin IT,United Kingdom,2
+Origin/ Halliburton,United States,2
+OverWrite,Germany,2
+Oxford Physiology,United Kingdom,2
+PAWSEY CSIRO/iVEC,Australia,2
+PCS Trading,India,2
+PGS,Brazil,2
+POSCO,"Korea, South",2
+Paramount Pictures,United States,2
+Pepsi,United States,2
+Pharmaceutical Company,China,2
+Philips Lighting,United States,2
+Phillips Electronics,United States,2
+Pitney Bowes,United States,2
+Posten,Sweden,2
+Postes & Telecom,Belgium,2
+Postsdam Institute for Climate Impact Research,Germany,2
+Potsdam Institute for Climate Impact Research,Germany,2
+Procter and Gamble,Belgium,2
+Public Services,United States,2
+QXL Poland SP ZOO,Poland,2
+Queen's University of Belfast/Trinity College Dub.,United Kingdom,2
+Quest,United States,2
+RIPS,Japan,2
+ROWIKA / Pulsen,Sweden,2
+RQCHP,Canada,2
+RQCHP/Calcul Quebec/Compute Canada Universit de Montral,Canada,2
+RQCHP/Compute Canada,Canada,2
+Rabobank NED,United States,2
+Research,United States,2
+Research USA,United States,2
+Revlon,United States,2
+Reynolds Metals,United States,2
+Ritsumeikan University,Japan,2
+Rochester Institute of Technology,United States,2
+Rover,United Kingdom,2
+Rubbermaid,United States,2
+S. A. IT,"Korea, South",2
+S3,United States,2
+SAP,Germany,2
+SAP,United States,2
+SAT/ISOSA,Mexico,2
+SCS S.r.l.,Italy,2
+SENAI/CIMATEC,Brazil,2
+SHARCNET - McMaster University,Canada,2
+SHARCNET - University of Waterloo,Canada,2
+SKT,South Korea,2
+SMVG,Switzerland,2
+SNPE,France,2
+SP Worldwide Logistics Indonesia,Indonesia,2
+Saab Automobile AB,Sweden,2
+Saab Military Aircraft,Sweden,2
+Samsung CARD,"Korea, South",2
+Samsung Capital,"Korea, South",2
+Sandia ATR,United States,2
+Sanpaolo Leasint SpA,Italy,2
+Saudi Aramco,United States,2
+Science Applications International Corporation (SAIC),United States,2
+Scientific research institution,China,2
+Scripps Institution of Oceanography,United States,2
+Semiconductor Company,China,2
+Semiconductor Company (G),United States,2
+Service Provider (D),China,2
+Shell,Malaysia,2
+ShengriLi,China,2
+Siemens Nixdorf,Germany,2
+Silicon Graphics,Japan,2
+Silicon Graphics,Singapore,2
+Silicon Graphics,United Kingdom,2
+Slovak Academy of Sciences (SAV),Slovak Republic,2
+Slovak Academy of Sciences (SAV),Slovakia,2
+Soccer Lottery,Japan,2
+Societa Interbancaria per I'Automazione,Italy,2
+Software Company (M),France,2
+Solution provider,Japan,2
+Sonofon A/S,Denmark,2
+Sonopress Inc,United States,2
+Sony Electronics,United States,2
+South Australian Center for Par. Comp.,Australia,2
+Southern Power Grid,China,2
+Stanford University High Performance Computing Center,United States,2
+"Supercomputing and Visualization in Paralel Laboratory, Universidad Autonoma Metropolitana",Mexico,2
+Supreme Court of Korea,"Korea, South",2
+Synopsys,United States,2
+"Systems Research Group, University of Hong Kong",Hong Kong,2
+T-Systems,Spain,2
+TAHAKOM,Saudi Arabia,2
+TEXACO,United States,2
+TSMC,Taiwan,2
+Techmex Far East Pte. Ltd.,Singapore,2
+"Technical University of Chemnitz, CHIC",Germany,2
+Technische Universitaet Cottbus,Germany,2
+Telecom SKT,"Korea, South",2
+Telecommunication Company,Spain,2
+The Italian Institute of Artificial Intelligence (AI4I),Italy,2
+Thompson LER,France,2
+Tokyo Denryoko,Japan,2
+Toronto Stock Exchange,Canada,2
+Toyo Tire & Rubber,Japan,2
+Transquest,United States,2
+Trinity College Dublin,Ireland,2
+Triumph Technology,Taiwan,2
+Tulip Trading,Australia,2
+UBS Warburg,United States,2
+UFRGS/Uni. Federal do Rio Grande do Sul,Brazil,2
+UK Astrophysical Fluids Facility/University of Leicester,United Kingdom,2
+UKAEA - University of Cambridge,United Kingdom,2
+UKI IS,United Kingdom,2
+UNOCAL,United States,2
+US Defense,United States,2
+US Government Classified (A),United States,2
+US Naval Research and Development Center,United States,2
+US Office Products,United States,2
+Unilever,United States,2
+Universitaet Saarbruecken,Germany,2
+"Universitaet Stuttgart, ITB",Germany,2
+Universitaet der Bundeswehr,Germany,2
+Universite des Sciences et Technologies de Lille,France,2
+University Bonn - Dep. of Applied Mathematics,Germany,2
+University Jaume I,Spain,2
+University at Albany,United States,2
+University of Alabama at Birmingham,United States,2
+University of Arkansas,United States,2
+University of Auckland,New Zealand,2
+"University of British Columbia - Cancer Center, Genome Science Center",Canada,2
+University of California - Santa Barbara,United States,2
+University of Cincinnatti,United States,2
+University of Delaware,United States,2
+University of Geneva,Switzerland,2
+University of Liege,Belgium,2
+University of Maine,United States,2
+University of Massachusetts,United States,2
+"University of Michigan, Center for Advanced Computing",United States,2
+University of Montreal,Canada,2
+University of Oxford,United Kingdom,2
+University of Parma,Italy,2
+University of Poznan,Poland,2
+University of Puerto Rico,United States,2
+University of Rochester - Laboratory for Laser E.,United States,2
+"University of Tokyo/Human Genome Center, Institute of Medical Science",Japan,2
+"University of Wales Swansea, Institute of Life Science",United Kingdom,2
+University of Zurich,Switzerland,2
+University of Zurich - Institute for Theoretical Physics,Switzerland,2
+Universität Erlangen,Germany,2
+Unocal,United States,2
+Utah Supercomputing Institute,United States,2
+VF Services,United States,2
+Viettel AI Platform,Vietnam,2
+Vrije Universiteit Brussel,Belgium,2
+Vyatsky State University,Russia,2
+W. Karmann GmbH,Germany,2
+WBSG/BB Data,Germany,2
+Waseda University,Japan,2
+Washington University,United States,2
+Web Content Provider(P),Germany,2
+Weizman Research Institute,Israel,2
+Wellpoint,United States,2
+West US3,United States,2
+Wiliams Energy,United States,2
+Yale University,United States,2
+Yamaichi Information Systems,Japan,2
+ZIAM (Center for Industrial Appl. of MPPs),Germany,2
+Zeta Ass.,United States,2
+Zuerich Versicherung,Switzerland,2
+Zurich American,United States,2
+eni,Italy,2
+general Electric Supply,United States,2
+gkv Informatik,Germany,2
+4SC AG,Germany,1
+ABC Daa Sp. Z 0.0.,Poland,1
+ACN/CINECA,Italy,1
+ADN Oil Company,Saudia Arabia,1
+AEA Technology,United Kingdom,1
+AIM Management,United States,1
+AMOCO,Canada,1
+ARC Espana,Spain,1
+ASCI,United States,1
+AT&T,Germany,1
+AUC,Denmark,1
+AVNET Pacific,Australia,1
+Abott Labs,United States,1
+Academic Site,United States,1
+Accenture,United Kingdom,1
+Adiva Computertechnologie GmbH,Germany,1
+Advanced Data Solution,United States,1
+Advizex Tech,United States,1
+Aerospace Company,United Kingdom,1
+Aerospace Company (D),United States,1
+Aerospatiale,France,1
+Agilent,Japan,1
+Agricultural Research,New Zealand,1
+"Agriculture, Forestry and Fisheries Research Council",Japan,1
+Air Liquide,France,1
+Aizu Univerity,Japan,1
+Alestra De LR,Venezuela,1
+Alibaba GROUP,China,1
+Alitalia SPA,Italy,1
+Allison Engine Corp.,United States,1
+Almacen Diasa,Spain,1
+Amt fuer Geoinformationswesen der Bundeswehr,Germany,1
+Anonymous,Germany,1
+Ares,France,1
+Arithmotechniki,Greece,1
+Army High Performance Computing Research Center,United States,1
+Asda Stores,United Kingdom,1
+"Athens HPC Lab,",Greece,1
+Atlanta Bus Center,United States,1
+Atos Origin,Netherlands,1
+"Automatic Data Processing, Inc (ADP)",United States,1
+Automotive Manufacturer #1,Japan,1
+Avent,United States,1
+Aventis Pharma GmbH,Germany,1
+Avinia Com. Ltd,South Africa,1
+Axone/IBM,France,1
+BMW AG,South Africa,1
+BMW AG,United Kingdom,1
+Banco International,Mexico,1
+Banco Popular,Puerto Rico,1
+Banco Vitalico,Austria,1
+Bank,Switzerland,1
+Bank Mandini,Indonesia,1
+Bank One,United States,1
+Bank Z,China,1
+Bank of Boston,United States,1
+Bank of Nigeria,Nigeria,1
+Banking,Canada,1
+Banking,Spain,1
+Banking (G2),Germany,1
+Barcelona Supercomputer Center,Spain,1
+Bayer,United States,1
+Bayer AG,Austria,1
+Becton Dickinson,United States,1
+Beijing Meteorlogical Bureau,China,1
+Beijing University,China,1
+Belgacom Corporate University,Belgium,1
+Bio Tech,United States,1
+Biotechnology,United States,1
+Boehringer,Germany,1
+Bourse Luxembourg,Luxembourg,1
+Bridgestone,Japan,1
+British Petroleum,United Kingdom,1
+Bundesministerium der Finanzen,Germany,1
+Burlington Northern,United States,1
+Burnham Service Corporation,United States,1
+C01N,Australia,1
+CAE Company,Taiwan,1
+CDM Technoconsulting,Italy,1
+CEDEX,Spain,1
+CIRCE,France,1
+CISI-Framatome,France,1
+CNRS / CC-IN2P3,France,1
+CNRS/INRIA,France,1
+CTI/ShanDong Common,"Korea, South",1
+CYTS Sysnet Electric,United Kingdom,1
+Cadence,United States,1
+Caixa Economica Federal,Brazil,1
+California State Auto Association,United States,1
+Canadian National Defense,Canada,1
+Cardiff University,United Kingdom,1
+CeSViMa - Centro de Supercomputación y Visualización de Madrid,Spain,1
+Cedars-Sinai,United States,1
+"Center for High-End Computer Systems, Virginia Tech",United States,1
+Center for Theoretical Biological Physics/UCSD,United States,1
+Centre Cyceron,France,1
+Centro Di Calcolo Interuniversiatrio Dell Italia,Italy,1
+Centro Euro-Mediterraneo sui Cambiamenti Climatici,Italy,1
+Centro Informatico Cientifico de Andalucia (CICA),Spain,1
+Cerveceria Polar,Venezuela,1
+Chartered Semiconductor Manufacturing,Singapore,1
+Chemical Company (A),Germany,1
+China Manufacturing Company (A),China,1
+China Petroleum,China,1
+China Petroleum University,China,1
+China State Grid,China,1
+Chinese University of Hong Kong,Hong Kong,1
+Chip Manufacturer,Israel,1
+Chip Manufacturer (C),United States,1
+Chip Manufacturer (E),United States,1
+Chip Manufacturer (F),Israel,1
+ChonBok University,"Korea, South",1
+Cisco,Netherlands,1
+City University of Hong Kong,Hong Kong,1
+Clam Associates Inc,United States,1
+Classified,Germany,1
+Classified,Japan,1
+Classified,Luxembourg,1
+Cleveland State University,United States,1
+Cold Spring Harbor Laboratory,United States,1
+Collaborative Research Center SFB/TRR55,Germany,1
+Columbia Movil,Colombia,1
+Comline AG,Germany,1
+Communications Company,Japan,1
+CompuNet,Germany,1
+Computacenter AG & Co. oHG,Germany,1
+"Computational Astrophysics Laboratory, RIKEN",Japan,1
+Compute Canada/WestGrid/Manitoba,Canada,1
+Consumer e-Commerce,China,1
+Consumer goods Company,United States,1
+Copaco DC B.V.,Netherlands,1
+Core Labs,United States,1
+Corporate Leasing,United States,1
+Cranfield University,United States,1
+Cray Computer Corporation,United States,1
+DESY,Germany,1
+DGA/Etablissement Technique d'Angers (ETAS),France,1
+DM Data,Denmark,1
+DOD,United States,1
+DSC (SEA),United States,1
+DST Canada Inc,Canada,1
+DTU CBS,Denmark,1
+DVG Bank,Germany,1
+Daimler Benz Quis,Germany,1
+Dalian University of Technology,China,1
+Dassault,France,1
+Data Processing Company,Germany,1
+Datacentrix (Pty) Limited,South Africa,1
+David Taylor Research Center,United States,1
+Defence Science Organization,Singapore,1
+Defence Science and Technology AMRL,Australia,1
+Defense Enterprise Computing Center,United States,1
+Defense Logistics,United States,1
+Defense Research Establishment,Canada,1
+Deutsche Morgan Grenfell,Germany,1
+Diasa Informatica,Spain,1
+Digital Media Company (F),India,1
+Digiton,Finland,1
+Direction Construction,France,1
+Donaldson,United States,1
+Dow Chemical Corp.,United States,1
+Du Pont Merck,United States,1
+Dublin Institute for Advanced Studies/ICHEC,Ireland,1
+Duke Energy,United States,1
+E&P Company (A),Australia,1
+E&P Company (D),United States,1
+E-Commerce,Germany,1
+E-commerce,United Kingdom,1
+EADS Airbus,France,1
+EDS,Canada,1
+EDS,Germany,1
+EDS de Mexico,Mexico,1
+ENS,France,1
+EPSRC,United Kingdom,1
+ESTEC,Netherlands,1
+EVIDEN,France,1
+Earth Resource Lab & MIT,United States,1
+Earthquake Research Institute,Japan,1
+Eastman Kodak,United States,1
+El Corte Ingles,Spain,1
+Electrabel,Belgium,1
+Electronic Technology Research Institute,China,1
+Electronic Warfare Associates (EWA),United States,1
+Electronics Manufacturer,United States,1
+Emery Worldwide,United States,1
+Emory University,United States,1
+Employment Service Company,United States,1
+Energy company (A),China,1
+Engineering Company,United States,1
+Engineering Lab.,Japan,1
+Ernst & Young,Canada,1
+Esprinet - Log. Distr. Eur. SRL,Italy,1
+Essent B.V.,Netherlands,1
+European Commission,Luxembourg,1
+European Patent Office,Austria,1
+Evergrow Grid,Sweden,1
+Exploration & Development Res. Inst. of Daqing Oil Field,China,1
+Fairchild Semiconductors,United States,1
+Fastonetech,China,1
+Federal Ministry for National Defense/STAB LRBS,Austria,1
+Finance Company,Canada,1
+Finance Company,Spain,1
+Finance Company,United Kingdom,1
+Finance Corp. (C),Japan,1
+Financial (V),United States,1
+Financial Corporation,United States,1
+Financial Institute,Japan,1
+Financial Institution,Switzerland,1
+Financial Institution (),China,1
+Financial Institution (C),United States,1
+Financial Institution (I),United States,1
+Financial Institution (U),Australia,1
+Financial Services (C),United States,1
+Financial Services (D),United States,1
+Financial Services (UK1),United Kingdom,1
+FinanzIT,Germany,1
+Finaref,France,1
+Fineco,Italy,1
+Finland Meteorological Institute,Finland,1
+Ford,Australia,1
+Forskningscenter Riso,Denmark,1
+Foundation for Computational Science (FOCUS),Japan,1
+France Telecom Mobile Services (FTMS),France,1
+Fraunhofer-Institut für Integrierte Schaltungen IIS,Germany,1
+Frito Lay,United States,1
+Fudan University,China,1
+Gaming Company (C),Philippines,1
+Gaming Company (C),Vietnam,1
+Gedas N.A. (VW),Mexico,1
+General Electric,United States,1
+General Electric Appliances,United States,1
+Generalitad,Spain,1
+Geophysical Company,United States,1
+Geophysical Development,United States,1
+Geoscience (E),Egypt,1
+Geoscience H,China,1
+Global Value Services S.P.A.,Italy,1
+Goodyear,United States,1
+Government,Bulgaria,1
+Government,Denmark,1
+Government,India,1
+Government,Singapore,1
+Government R&D Centre,Malaysia,1
+Goyo Kensetu,Japan,1
+Greek Research and Technology Network,Greece,1
+Grupo Elektra,Mexico,1
+Gulfstream,United States,1
+HI3G ACCESS AB,Sweden,1
+HP,Germany,1
+HP,Netherlands,1
+HP Financial Services,Netherlands,1
+HP Ford Project,United States,1
+HP International Bank PLC,Netherlands,1
+HPC Midlands Plus,United Kingdom,1
+HPFS/COMCAST,United States,1
+Halliburton,United States,1
+Hanaro Telecom/Sysore,Japan,1
+Harvard Medical School,United States,1
+Harwell Laboratory,United Kingdom,1
+Health Industry,United States,1
+Heriot Watt University,United Kingdom,1
+Herman Miller,United States,1
+Hewlett Packard,United States,1
+Hewlett-Packard,Japan,1
+Hiroshima University - IPC,Japan,1
+Hitachi Power & Industrial Systems R&D Lab.,Japan,1
+Hoechst AG,Germany,1
+Holiday Inns International,United States,1
+Hydro-Quebec,Canada,1
+Hyper Information System Co,"Korea, South",1
+IAC - BSC,Spain,1
+IBM,Canada,1
+IBM,Germany,1
+IBM,United Kingdom,1
+IBM - Deep Computing Capacity on Demand Center,France,1
+IBM - Kawasaki,Japan,1
+IBM - Olympic Games,Australia,1
+IBM Bedfont Lakes,United Kingdom,1
+IBM Germany,Germany,1
+IBM/DOE,United States,1
+IBM/Naval Oceanographic Office (NAVOCEANO),United States,1
+ICG,Germany,1
+ICM2/KBN,Poland,1
+IDRIS/GENCI,France,1
+IFPEN,France,1
+IIT Kanpur,India,1
+IMM UrOAN,Russia,1
+IMS Health,United States,1
+INA Werk Schaffler,Germany,1
+ING Bank,Netherlands,1
+INTESA,United States,1
+ISA Technologies,Australia,1
+ISSC,Italy,1
+IT Company,China,1
+IT Consulting Services,United States,1
+IT Service Provider (B),Germany,1
+IT Service Provider (C),France,1
+IT Service Provider (C),Germany,1
+IT Service Provider (H),China,1
+IT Services,Russia,1
+IT Services Provider (B),Belgium,1
+ITESM,Mexico,1
+"Imperial College of Science, Technology & Medicine",United Kingdom,1
+Industrial Classified (B),United States,1
+Industrial Company,Russia,1
+Industrial Research,India,1
+Industry Classified,China,1
+Infopoint/Renault,France,1
+Informatikzentrum Niedersachsen (IZN),Germany,1
+Information Processing Service,United States,1
+Information Systems Management (BC),Canada,1
+Information Technology,United States,1
+Information Technology Company,Germany,1
+Infospace Inc.,United States,1
+Infostrada SPA,Italy,1
+Inpharmatica,United States,1
+"Inst. of Agriculture, Forest & Fisheries",Japan,1
+Institute Francais du Petrole,France,1
+Institute for Basic Science (IBS),"Korea, South",1
+Institute for Bioorganic Chemistry,Poland,1
+Institute of Meteorology and Water Management (IMGW),Poland,1
+Institute of Science and Technology Austria,Austria,1
+Instituto de Estudos do Mar,Brazil,1
+Intel Data Center Demos c/o ViaWest DataCenter,United States,1
+Internal Revenue Service (IRS) - ITCC,United States,1
+Internal Revenue Service (IRS) - TAPS,United States,1
+Internet,United States,1
+Internet Company (I),China,1
+Internet Service (P),China,1
+Internet Service (U),China,1
+IntesaBci Sistemi,Italy,1
+Ishikawajima Harima,Japan,1
+Itochu Electronics,United Kingdom,1
+James River,United States,1
+Janssen Parmaceutical Centre for Molecular Design,Belgium,1
+Jiangxi Beijing,China,1
+KBR/ Halliburton,United States,1
+KTH - Royal Institute of Technology/Stockholm Brain Institute,Sweden,1
+Kansas State University,United States,1
+Kao,Japan,1
+Kawasaki Motor,Japan,1
+Kobe Seiko,Japan,1
+Kobe Steel,Japan,1
+Kobe University,Japan,1
+Kohls,United States,1
+Kone Cranes,China,1
+Korea Investment Trust,"Korea, South",1
+Kozo Keikaku Research,Japan,1
+Kumagaigumi,Japan,1
+Kuoni AG Reisebuero,Switzerland,1
+LOREN,Taiwan,1
+Laboratory for Systems Biology and Medicine/RCAST. The University of Tokyo,Japan,1
+Lafayette Economic Development Authority,United States,1
+Landis Group N.V.,Netherlands,1
+Lawrence Berkeley National Laboratory,United States,1
+Lenovo Innovation Center,Germany,1
+Library of Congress,United States,1
+Lidl & Schwartz,Germany,1
+Linux Networx,United States,1
+Lockheed-Marrietta,United States,1
+Logistic Services (F),Russia,1
+Logistics Group,Germany,1
+Loisirs,France,1
+Lorenzian,United States,1
+MBNA,United States,1
+MITI,Japan,1
+MRC,United Kingdom,1
+Main Computer Center of Roshydromet,Russia,1
+Manufacturing Company,Germany,1
+Manufacturing Company,"Korea, South",1
+Manufacturing Company,Mexico,1
+Manufacturing Company,Taiwan,1
+Marubeni Corp,Japan,1
+"Massey University Albany, IIMS & The Allan Wilson Centre",New Zealand,1
+Maui Research and Technology Center (MRTC),United States,1
+Max Planck Computing and Data Facility  (MPCDF),Germany,1
+Max-Planck-Gesellschaft MPI/Klimarechenzentrum,Germany,1
+Max-Planck-Gesellschaft MPI/Polymerforschung,Germany,1
+Max-Planck-Gesellschaft MPI/Stroemungsforschung,Germany,1
+May & Speh,United States,1
+McGill University,Canada,1
+McKesson,United States,1
+Meaningful Machines,United States,1
+Media Company,United States,1
+MediaOne,United States,1
+Medline Industries,United States,1
+Memorial Sloan Kettering Cancer Center High Performance Computing Group,United States,1
+Mercedes-Benz,Germany,1
+Middle East Technical University,Turkey,1
+Miele GmbH,Germany,1
+Ministry of Agriculture,Japan,1
+Minority Alliance,United States,1
+Mitsubishi Heavy Industries,Japan,1
+Mitsubishi Research Inst. K. K.,Japan,1
+Mitsui Toatsu Chemical,Japan,1
+Moffitt Cancer Center,United States,1
+Mohamed bin Zayed University of Artificial Intelligence,United Arab Emirates,1
+Montan University of Loeben,Austria,1
+Moody's,United States,1
+Moore Corporation,United States,1
+Moscow Institute of Physics and Technology,Russia,1
+Motorola,China,1
+Motorola,United Kingdom,1
+NCCOSC,United States,1
+NCTU,Taiwan,1
+NHK,Japan,1
+NIIFD,Hungary,1
+NIIFI-Debrecen,Hungary,1
+NKK,Japan,1
+NRC's Steacie Institute for Molecular Sciences,Canada,1
+NSYSU,Taiwan,1
+NYCE Sales Corp,United States,1
+NatWest Markets,United Kingdom,1
+National Astronomical Observatory of Japan (NAOJ),Japan,1
+National Fusion Research Institute,"Korea, South",1
+National Supercomputing Institute,Taiwan,1
+National Taiwan University,Taiwan,1
+National University of Defense Technology,China,1
+Nationwide Life Insurance,United States,1
+Near East University,Cyprus,1
+Near East University,Turkey,1
+Nederlandse Aardolie Maatschappij BV,Netherlands,1
+NeiMeng Mobile,China,1
+New York City - Department of Finance,United States,1
+New York State Department of Labor,United States,1
+New York University at Abu Dhabi,United Arab Emirates,1
+NewLook,United Kingdom,1
+"Next Generation Sequencing Centre, Centre of New Technologies, University of Warsaw",Poland,1
+Nihon Unisys,Japan,1
+Nipondenso,Japan,1
+Nippon DEC,Japan,1
+Nippon Koukan,Japan,1
+Nokia Oy,Finland,1
+Norfolk Southern Railroad,United States,1
+Northrop Grumman,United States,1
+Norwest Financial Services,United States,1
+OCS Distribution Deutschalnd GmbH,Germany,1
+OPU,Japan,1
+Oesterreichische Post,Austria,1
+Oil Company,Mexico,1
+Online Computer Library Center (OCLC),United States,1
+Online Gaming (D),Singapore,1
+Orange Telecom,United Kingdom,1
+Osaka Sangyo University,Japan,1
+Osaka University - Research Center for Nuclear Physics,Japan,1
+Otto Versand,Germany,1
+Oxy Petroleum,Qatar,1
+P&P,United Kingdom,1
+PCIM/IFREMER,France,1
+PCS Inc,United States,1
+PT Communications,Portugal,1
+Paprikaas Interactive Services,India,1
+Paradigm Geophysical,United Kingdom,1
+"Pennsylvania State University, CSE",United States,1
+Pfizer,United Kingdom,1
+Pfizer,United States,1
+Pharmaceutical,United Kingdom,1
+Pioneer-Standard Electronics,United States,1
+Pluz BV,Netherlands,1
+Publishing Company,United States,1
+Quadrics,Italy,1
+R.L. Polk,United States,1
+RIKEN Advanced Institute for Computational Science,Japan,1
+RQCHP/Calcul Quebec/Compute Canada Université de Montréal,Canada,1
+RR Donnelley,United States,1
+Raytheon/JPL,United States,1
+Rearden Commerce,United States,1
+Regionales Rechenzentrum Erlangen (RRZE),Germany,1
+"Rensselaer Polytechnic Institute, Computional Center for Nanotechnology Innovations",United States,1
+Research (B),China,1
+Research Agency,India,1
+"Research Center for Explosion Safety, AIST",Japan,1
+Research Classified,Japan,1
+Responsor,Sweden,1
+Retail,New Zealand,1
+Retail,United Kingdom,1
+Retailer A,Australia,1
+Retailer B,United States,1
+Rikei Technical Center,Japan,1
+Robert Bosch,Germany,1
+Ryder TRS,United States,1
+Ryukoku University Seta,Japan,1
+SFB/TR55 at Fujitsu Technology Solutions GmbH,Germany,1
+SGI/New Mexico Computing Applications Center (NMCAC),United States,1
+SHARCNET - University of Guelph,Canada,1
+SMHI,Sweden,1
+SNECMA,France,1
+STJU,China,1
+Safelite Glass,United States,1
+Salomon Bros.,United Kingdom,1
+Sandoz,United States,1
+Santa Lucia SA,Spain,1
+Saudi Aramco EXPEC,Saudi Arabia,1
+Science Institute,South Korea,1
+Sears,Canada,1
+Semiconductor Company (B),United States,1
+ShanDong High Performance Computing Center,China,1
+Shimizu Corporation,Japan,1
+Shinhan Bank,"Korea, South",1
+Silicon Graphics,Canada,1
+Silicon Graphics,France,1
+Silicon Graphics,Germany,1
+Simon Fraser University,Canada,1
+Singapore Airlines Limited,Singapore,1
+Sita,Canada,1
+Software Company,Taiwan,1
+Software Company (M),Brazil,1
+Software Company (M),China,1
+Software Company (M) SW,Switzerland,1
+Software Company MKO,South Korea,1
+Sony Intelligence Dynamics Laboratories Inc,Japan,1
+Sotware Developer,United States,1
+Southwest Gas,United States,1
+Square LA,United States,1
+St. Jude Children's Research Hospital,United States,1
+Staag Imaging,United States,1
+Stanford Linear Accelerator Center,United States,1
+Starbucks,United States,1
+State Street Bank,United States,1
+State of Georgia,United States,1
+State of Illinois,United States,1
+"Stony Brook/BNL, New York Center for Computional Sciences",United States,1
+Sun Project Blackbox,United States,1
+Swinburne University of Technology,Australia,1
+Swisscom,Switzerland,1
+Sybase,United States,1
+Syrrx,United States,1
+Systemat Services,Belgium,1
+T-Mobile,United Kingdom,1
+TEL,Japan,1
+TRW,Germany,1
+TTL Information Technology AG,Germany,1
+Tabacalera,Spain,1
+Taganrog Institute of Technology / Hewlett Packard,United Kingdom,1
+Takenaka Komuten,Japan,1
+Technical Engineering Molecular,Japan,1
+Technical University of Denmark,Denmark,1
+Tel Aviv University,Israel,1
+Telecom Company,Mexico,1
+Telecommunication Company,Belgium,1
+Telecommunication Company,Brazil,1
+Telecommunication Company,Russia,1
+Telecommunication Company,Turkey,1
+Telefonica Servicios Moviles,Spain,1
+Telefonica del Peru,Peru,1
+Telmex,Mexico,1
+Tennessee Valley Authority (TVA),United States,1
+TerraPower/Intellectual Ventures,United States,1
+"Theoretical Chemistry, Ruhr-University Bochum",Germany,1
+Thomas Jefferson National Accelerator Facility,United States,1
+Thomson RCM - Radars Contre-Mesures,France,1
+Thomson/EDF,France,1
+Tokyo University - Computer Science,Japan,1
+Tokyo University - Institute for Cosmic Ray Research,Japan,1
+Tokyo University of Science,Japan,1
+TongMyong University of Information Technology,"Korea, South",1
+Toyoda Oriki,Japan,1
+Toyohashi Technical and Science Univ.,Japan,1
+Toyota Machinery,Japan,1
+Trading Company,Switzerland,1
+Travelocity,United States,1
+Tres Grand Centre de calcul du CEA,France,1
+Triaton,Germany,1
+Turbomeca Pau,France,1
+UK Post Office,United Kingdom,1
+US Army Space and Missile Defense Command/Simulation Center,United States,1
+US Army TACOM,United States,1
+USAA,United States,1
+Unicredito,Italy,1
+Unilever,United Kingdom,1
+Union Bank of Switzerland,Switzerland,1
+Union Carbide,United States,1
+Unis Digital Co. Ltd.,China,1
+United Healthcare,United States,1
+Universidad Autonoma Metropolitana,Spain,1
+Universidad Politecnica Madrid,Spain,1
+Universidad de Cantabria - BSC,Spain,1
+Universidad de Cantabria - SSC,Spain,1
+Universidad de Granada,Spain,1
+Universidad de Malaga - BSC,Spain,1
+Universidad de Zaragoza - BSC,Spain,1
+Universitaet Bayreuth,Germany,1
+Universitaet Bielefeld,Germany,1
+Universitaet Bochum,Germany,1
+Universitaet Bremen,Germany,1
+Universitaet Duisburg,Germany,1
+Universitaet Giessen,Germany,1
+Universitaet Hannover,Germany,1
+Universitaet Heidelberg,Germany,1
+Universitaet Kassel,Germany,1
+Universitaet Konstanz,Germany,1
+Universitaet Paderborn – PC2,Germany,1
+Universite Blaise Pascal,France,1
+Universite Catholique,Belgium,1
+Universiteit Gent,Belgium,1
+University Bonn,Germany,1
+University College Dublin,Ireland,1
+University Health Network - University of Toronto,Canada,1
+University Northern Arizona,United States,1
+University for Industry,United Kingdom,1
+University of Alberta,Canada,1
+University of California - Irvine,United States,1
+University of Iowa,United States,1
+University of Jena,Germany,1
+University of Leuven,Belgium,1
+University of Louisville,United States,1
+University of Pittsburgh - Medical Center,United States,1
+University of Rijeka,Croatia,1
+University of San Paulo,Brazil,1
+University of Seoul - Seoul GRID Center,"Korea, South",1
+University of Siegen,Germany,1
+University of Technology,Austria,1
+"University of Texas, Health Science Center at Houston",United States,1
+"University of Tokyo/Human Genome Centre, Institute of Medical Science",Japan,1
+University of Twente,Netherlands,1
+University of Uppsala,Sweden,1
+University of Warwick,United Kingdom,1
+"University of Warwick, Centre for Scientific Computing",United Kingdom,1
+University of Waterloo,Canada,1
+University of Wroclaw,Poland,1
+University of Wyoming - Advanced Research Computing Center,United States,1
+Uppsala University,Sweden,1
+VEW (Ver. Elekt. Westfalen),Germany,1
+Valencia Community College,United States,1
+Veritas DGC,Singapore,1
+Visa,United States,1
+Vital-IT,Switzerland,1
+Vodafone,Ireland,1
+Volkswagen Bank,Germany,1
+WM Data,Sweden,1
+WPAFB,United States,1
+Walgreens Company,United States,1
+"Washington University, Genome Sequencing Center",United States,1
+Waste Management,United States,1
+Weather Forcasting (W),France,1
+Web Content Provider,Russia,1
+Web Content Provider (L),Ireland,1
+Web Services Company (F),Ireland,1
+Wells Fargo Bank,United States,1
+West Deutsche Landesbank,United Kingdom,1
+West Publishing,United States,1
+Westdeutsche Landesbank,Germany,1
+Western Geophysical,Egypt,1
+Westfälische Wilhelms-Universität Münster,Germany,1
+Williams Information Technology,Saudia Arabia,1
+Williams Racing,United Kingdom,1
+Williams-Sonoma,United States,1
+Wincor Nixdorf Portavis,France,1
+Witco,United States,1
+World Wide Technologies,United States,1
+Wright-Patterson AFB,United States,1
+Xerox,United States,1
+Xfera Moviles,Spain,1
+YEJI Information Technology,"Korea, South",1
+Yahoo Japan Corporation,Japan,1
+Yamaguchi University,Japan,1
+Yokohama Rubber,Japan,1
+Yuan Rong Development,China,1
+aQuantive Inc,United States,1
+debis Systemhaus,United States,1
+ePlus Technology Inc,United States,1
+eSurfing Cloud,China,1

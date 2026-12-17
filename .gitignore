@@ -1,0 +1,10 @@
+# Downloaded Top500 originals: fetched by R/01_download_top500.R, not redistributed
+raw/
+
+# Redundant with system_panel.csv (same rows, fewer columns); the .rds is kept for the pipeline
+data/system/top500_entries.csv
+
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/

@@ -1,0 +1,15 @@
+site_pattern,country,category_override,rationale
+^Google( LLC)?$|Google Cloud|Google DeepMind,United States,5_hyperscaler,Alphabet/Google <e2><80><94> market-driven paradigm
+^Microsoft( Azure| Corporation)?$|Azure,United States,5_hyperscaler,Microsoft / Azure
+^Meta( Platforms)?|^Facebook,United States,5_hyperscaler,Meta / Facebook
+^Amazon|AWS|Amazon Web Services,United States,5_hyperscaler,AWS
+^Apple( Inc)?,United States,5_hyperscaler,Apple
+^Oracle( Corporation| Cloud)?,United States,5_hyperscaler,Oracle Cloud
+^NVIDIA( Corporation)?$,United States,5_hyperscaler,NVIDIA as operator (not manufacturer)
+^xAI,United States,5_hyperscaler,xAI Colossus class
+CoreWeave|Lambda Labs,United States,5_hyperscaler,GPU-cloud pure-plays
+^Alibaba( Group| Cloud)?,China,5_hyperscaler,Alibaba Cloud
+^Tencent,China,5_hyperscaler,Tencent
+^Baidu,China,5_hyperscaler,Baidu
+^ByteDance,China,5_hyperscaler,ByteDance
+^Huawei( Technologies| Cloud)?,China,5_hyperscaler,Huawei <e2><80><94> PRC-affiliated hyperscaler

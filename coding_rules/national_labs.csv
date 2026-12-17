@@ -1,0 +1,27 @@
+site_pattern,country,category_override,rationale
+Oak Ridge National Laboratory|^ORNL,United States,2_public_research,DOE national lab
+Argonne National Laboratory|^ANL,United States,2_public_research,DOE national lab
+Lawrence Livermore|LLNL,United States,2_public_research,DOE/NNSA national lab
+Los Alamos|LANL,United States,2_public_research,DOE/NNSA national lab
+Sandia,United States,2_public_research,DOE/NNSA national lab
+Lawrence Berkeley|NERSC|LBNL,United States,2_public_research,DOE national lab
+Pacific Northwest|PNNL,United States,2_public_research,DOE national lab
+Brookhaven|BNL,United States,2_public_research,DOE national lab
+NCSA|National Center for Supercomputing,United States,2_public_research,NSF national centre
+TACC|Texas Advanced Computing Center,United States,2_public_research,NSF national centre
+RIKEN|Center for Computational Science,Japan,2_public_research,RIKEN R-CCS
+Jülich|JSC|Forschungszentrum J,Germany,2_public_research,Jülich Supercomputing Centre
+LRZ|Leibniz,Germany,2_public_research,Leibniz Supercomputing Centre
+HLRS|Höchstleistungsrechenzentrum,Germany,2_public_research,HLRS Stuttgart
+CSCS|Swiss National Supercomputing,Switzerland,2_public_research,CSCS Lugano
+CINECA,Italy,2_public_research,CINECA
+BSC|Barcelona Supercomputing,Spain,2_public_research,BSC MareNostrum
+EPCC|Edinburgh Parallel Computing,United Kingdom,2_public_research,EPCC
+CEA,France,2_public_research,CEA national lab
+GENCI|IDRIS|CINES|TGCC,France,2_public_research,French national HPC
+CSC - IT Center for Science,Finland,2_public_research,CSC / LUMI host
+KISTI|Korea Institute of Science,South Korea,2_public_research,KISTI
+National Supercomputing Center,China,2_public_research,NSCC-Wuxi/Guangzhou/Tianjin/Shenzhen
+NSCC|National Supercomputer Center,China,2_public_research,NSCC variants
+Computer Network Information Center|CNIC,China,2_public_research,CAS / CNIC
+Chinese Academy of Sciences,China,2_public_research,CAS institutes

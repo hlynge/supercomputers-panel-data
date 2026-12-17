@@ -1,0 +1,10 @@
+site_pattern,country,category_override,rationale
+China Telecom|China Mobile|China Unicom,China,6_state_soe,PRC SOE telecom <e2><80><94> state-directed despite industry segment
+Sinopec|PetroChina|CNOOC|CNPC,China,6_state_soe,PRC state oil/gas
+ICBC|Bank of China|China Construction Bank|Agricultural Bank of China,China,6_state_soe,PRC big-four SOE banks
+State Grid,China,6_state_soe,State Grid Corporation of China
+China Meteorological,China,6_state_soe,China Meteorological Admin
+Gazprom|Rosneft|Lukoil,Russia,6_state_soe,Russian state energy
+Sberbank|VTB,Russia,6_state_soe,Russian state banks
+Saudi Aramco|Aramco,Saudi Arabia,6_state_soe,Saudi Aramco
+G42|Technology Innovation Institute|TII,United Arab Emirates,6_state_soe,UAE state-linked AI infrastructure

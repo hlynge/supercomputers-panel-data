@@ -1,0 +1,40 @@
+site_pattern,country,category_override,rationale
+"^Government$","United States",1_government,US classified/government systems — inconsistent Segment across lists
+"^Government$","China",1_government,PRC government systems
+"^Government$","United Kingdom",1_government,UK government systems
+"^Government$","France",1_government,French government systems
+"^Government$","Germany",1_government,German government systems
+"^Government$","Canada",1_government,Canadian government systems
+"^Government Classified$","United States",1_government,US classified systems
+"^Classified$","United States",1_government,US classified systems
+"^Defense$","United States",1_government,US DoD systems
+"^ERDC DSRC","United States",1_government,US Army Corps of Engineers — Engineer Research and Development Center
+"^Air Force Research Laboratory","United States",1_government,USAF research computing
+"^Defense Research Agency","United Kingdom",1_government,UK Defence Research Agency
+"^Korea Meteorological","South Korea",1_government,KMA — government weather service
+"^Public Services$","United States",1_government,US government services
+"^National Center for High Performance Computing","Taiwan",2_public_research,NCHC — Taiwan national HPC centre
+"^National Institutes of Health|^NIH","United States",2_public_research,NIH — federal research agency
+"^Cenaero$","Belgium",2_public_research,Belgian aerospace research centre (non-profit)
+"^Bio Informatics Institute","Singapore",2_public_research,A*STAR research institute
+"^Information Initiative Center","Japan",3_academic,Japanese university HPC centre
+"^Telecom Operator","China",6_state_soe,Anonymised PRC telecom — almost certainly state-owned (China Unicom or similar)
+"^CMCC$","China",6_state_soe,China Mobile Communications Corporation
+"^Bank G$","China",6_state_soe,Anonymised PRC bank — likely state-owned (big-four or policy bank)
+"^Bank I$","China",6_state_soe,Anonymised PRC bank — likely state-owned
+"^Bank Z$","China",6_state_soe,Anonymised PRC bank — likely state-owned
+"^Chinese Bank A$","China",6_state_soe,Anonymised PRC bank — likely state-owned
+"^Azure West US","United States",5_hyperscaler,Microsoft Azure data centre
+"^West US3$","United States",5_hyperscaler,Microsoft Azure data centre
+"^Internet Service [A-Z]$|^Internet Service \\([A-Z]\\)$","China",4_private,Anonymised PRC internet company (Alibaba/Tencent/Baidu/JD etc.)
+"^Internet Company$|^Internet Company [A-Z]$|^Internet Company \\([A-Z]\\)$","China",4_private,Anonymised PRC internet company
+"^AI company","China",4_private,Anonymised PRC AI company
+"^Financial Institution$","France",4_private,French financial institution
+"^IT Services Provider$","Japan",4_private,Japanese IT services company
+"^Leonardo SpA$","Italy",4_private,Italian defence/aerospace contractor (publicly traded)
+"^Aleph Alpha$","Germany",4_private,German AI startup
+"^Nebius$","Netherlands",4_private,Yandex spin-off AI cloud company
+"^Ahrefs","United States",4_private,SEO company
+"^DeepL","Sweden",4_private,AI translation company
+"^Fastweb","Italy",4_private,Italian telecom (Swisscom subsidiary)
+"^System Integrator$","United States",4_private,US systems integrator
