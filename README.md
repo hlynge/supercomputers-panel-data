@@ -71,5 +71,5 @@ TOP500.org as the source of the underlying lists.
 
 ## License
 
-Code: MIT. Coding and derived data: CC BY 4.0. The underlying list records are
-© TOP500.org. See [LICENSE](LICENSE).
+Data and coding rules: [CC BY 4.0](LICENSE) · Code in `R/`: [MIT](LICENSE-CODE) ·
+Underlying list records © TOP500.org (no licence stated; please credit TOP500.org).
